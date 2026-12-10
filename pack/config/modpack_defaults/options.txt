@@ -1,2 +1,3 @@
 version:5023
-resourcePacks:["vanilla","continuity:default","continuity:glass_pane_culling_fix","file/Redstone Tweaks 2.5.6.zip"]
+resourcePacks:["vanilla","continuity:default","continuity:glass_pane_culling_fix","file/Minimal Armor v2.zip","file/No Player Helmets v6.zip","file/Simple Grass Flowers v2.0.0.zip","file/enchant-icons-26.2-v1.3.zip","file/Redstone Tweaks 2.5.6.zip","file/ji-afk-cinematic-local","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Fancy Crops v1.4.zip","file/01 - Xtr3am Totem Cycle.zip","file/Connected-Paths 26.2-26.3 v3.1.1.zip","file/Enchantment Glows v1.13.zip","file/FreshAnimations_v1.11.2_26.1+.zip","file/FA+All_Extensions-v1.10.2.zip","file/sunbathing-v1.14.zip","file/qrafty's-capitalized-font-4.1.zip"]
+incompatibleResourcePacks:["file/enchant-icons-26.2-v1.3.zip"]

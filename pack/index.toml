@@ -282,7 +282,7 @@ hash = "f9ce478a7263a91a9234e4b6414fce1e4b1a62968350d0557d594d1ff78bab74"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "a559d901315d136b0fb8e32a88e3d11a40e06d8919aaa238fb0aa24fb1e6e96c"
+hash = "292ded52484969be52dbdf434313885e980bd69f9aeee33502dd1d16efe86ee9"
 
 [[files]]
 file = "config/moremousetweaks.json"
