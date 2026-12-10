@@ -236,8 +236,8 @@ cristel-lib:rWxmPrGC
 moogs-structure-lib:FTWnGmVI
 resourceful-config:t3odHyFJ
 jamlib:nlVdNwtg
-anti-enderman-grief:fLAviSZJ
-amh:uoM8SIYC
+datapack:anti-enderman-grief:fLAviSZJ
+datapack:amh:uoM8SIYC
 better-combat:8Vyq1h9a
 better-stats:ToZHtO1f
 bookshelf-inspector:ShIoLf04
@@ -276,7 +276,7 @@ voxy-server-side:ETxYoOtv
 - **Item Pickup Notifier entfernt**: die als 26.3 geführte Datei ist für Minecraft 1.21.10 gebaut (alte intermediary-Namen) und lädt beim Start selbst ein neues Jar von Modrinth in den Ordner `ashkiano-updates`. Nicht verwenden.
 - **Enchant Icons, Simple Grass Flowers**: nur für 26.2 geführt, am Testclient prüfen (E5).
 - **AutoSwitch** entfernt, **Voxy** aktiviert (Plan).
-- **Blockprüfung:** eigene Blöcke oder Items außer den zwei Kompassen: Streams Reflowing (Block `stream`), Fast Item Frames (Rahmen als Blöcke), Horseman (Item `copper_horn`). Am 2026-12-10 entschieden: alle drei bleiben. Wird einer davon später entfernt, gehen seine Blöcke und Items verloren.
+- **Blockprüfung:** eigene Blöcke oder Items außer den zwei Kompassen: Streams Reflowing (Block `stream`), Fast Item Frames (Rahmen als Blöcke), Horseman (Item `copper_horn`). Am 2026-12-10 entschieden: alle drei bleiben. Wird einer davon später entfernt, gehen seine Blöcke und Items verloren, bei Horseman und Dungeons and Taverns auch deren Entities und Spawn-Eier.
 - **Dungeons and Taverns** liegt auf Server und Client, weil die Modelle für Karten und Schlüssel im Jar stecken.
 - **Tasten:** Schema aus 1.1.0 unverändert, neue Mods behalten ihre eigenen Standardtasten. Konflikte und `/wp_gui` am Testclient prüfen.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
