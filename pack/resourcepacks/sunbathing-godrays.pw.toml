@@ -1,0 +1,13 @@
+name = "Sunbathing Godrays"
+filename = "sunbathing-v1.14.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YSIJ1xkc/versions/c0UvRs9s/sunbathing-v1.14.zip"
+hash-format = "sha512"
+hash = "4a38321d7cc07d85c2707b684dbf58442b93e5cbbea1037d1237008916755b1b7a1620978aa70b3225b95691d1d50cd567d97b822778e79c1f80d58751827a5e"
+
+[update]
+[update.modrinth]
+mod-id = "YSIJ1xkc"
+version = "c0UvRs9s"

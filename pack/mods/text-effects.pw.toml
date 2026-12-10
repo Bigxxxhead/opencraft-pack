@@ -1,0 +1,13 @@
+name = "Text Effects"
+filename = "text-effects-0.0.5+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TXwLqayf/versions/hRtw8rgl/text-effects-0.0.5%2B26.3.jar"
+hash-format = "sha512"
+hash = "8f81bcae69d95b68f9b3777f02081439b28fa40e79cff23bc9bee7f43b522b3a1f221cc642df0eabc21bb1bded1d3dd40b2879c64024dd7b77ffc13b6e7fbd34"
+
+[update]
+[update.modrinth]
+mod-id = "TXwLqayf"
+version = "hRtw8rgl"

@@ -1,0 +1,13 @@
+name = "Entity Selection Outlines"
+filename = "eg_entity_outlines-1.1.0+26.3-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OiDD7Eua/versions/lYeOSlJ9/eg_entity_outlines-1.1.0%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "d3518b038f29720779717e4ac819eec19a93db6df6b74f42b4baec9a1189fe37e4ae6bcdc796e89395b6f14fe307c9dedba62d674ad8197ede04cb603dde37c9"
+
+[update]
+[update.modrinth]
+mod-id = "OiDD7Eua"
+version = "lYeOSlJ9"

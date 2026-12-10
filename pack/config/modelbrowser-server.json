@@ -1,0 +1,5 @@
+{
+  "items_always_equippable": true,
+  "items_always_remove_glint": true,
+  "minecraft_namespace_allowed": true
+}

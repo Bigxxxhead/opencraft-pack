@@ -1,0 +1,67 @@
+# Pre-commit hooks for bighead's homelab repos
+# Install: pre-commit install
+# Run manually on all files: pre-commit run --all-files
+# Update hook versions: pre-commit autoupdate
+
+# pack/ unverändert lassen: packwiz führt Prüfsummen über jede Datei
+repos:
+  # ============================================================
+  # Secret detection - HARD BLOCK
+  # ============================================================
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+        name: gitleaks (secret scan)
+        # Use the homelab-wide config
+        args:
+          - --config=.gitleaks.toml
+          - --verbose
+          - --redact
+
+  # ============================================================
+  # File hygiene
+  # ============================================================
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      # Prevent committing very large files (default: 500kB)
+      - id: check-added-large-files
+        args: [--maxkb=500]
+      # Trailing whitespace
+      - id: trailing-whitespace
+        exclude: ^pack/
+      # End-of-file newline
+      - id: end-of-file-fixer
+        exclude: ^pack/
+      # YAML validity
+      - id: check-yaml
+        # Allow multi-document YAML (Kubernetes, sops sometimes)
+        args: [--allow-multiple-documents]
+      # JSON validity
+      - id: check-json
+      # TOML validity
+      - id: check-toml
+      # Merge conflict markers left behind
+      - id: check-merge-conflict
+      # Detect AWS credentials (extra net beyond gitleaks)
+      - id: detect-aws-credentials
+        args: [--allow-missing-credentials]
+      # Detect private keys
+      - id: detect-private-key
+      # Executables have shebangs
+      - id: check-executables-have-shebangs
+      # Shebangs imply executable
+      - id: check-shebang-scripts-are-executable
+      # No tabs where spaces are expected (configurable per repo)
+      # Disabled globally - some repos legitimately want tabs (Makefile, Go)
+      # - id: forbid-tabs
+
+  # ============================================================
+  # Shell script linting (relevant for backup-nas.sh, etc.)
+  # ============================================================
+  - repo: https://github.com/shellcheck-py/shellcheck-py
+    rev: v0.10.0.1
+    hooks:
+      - id: shellcheck
+        args: [--severity=warning]

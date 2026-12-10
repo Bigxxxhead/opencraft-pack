@@ -1,0 +1,13 @@
+name = "Cinematic Zoom (Fabric)"
+filename = "cinematiczoom-26.3-1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LBKcRJTu/versions/y4gNaUmv/cinematiczoom-26.3-1.2.jar"
+hash-format = "sha512"
+hash = "b79cc933923fc52de39580e3f52b7f1ad5559baf778238b4b78345bc2845d0c974ca49830aac6537438da2941419b3f84094c4969a2b8c5c257f2c28b7754135"
+
+[update]
+[update.modrinth]
+mod-id = "LBKcRJTu"
+version = "y4gNaUmv"

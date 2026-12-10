@@ -1,0 +1,13 @@
+name = "Fresh Animations: Extensions"
+filename = "FA+All_Extensions-v1.10.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YAVTU8mK/versions/bQvLff4B/FA%2BAll_Extensions-v1.10.2.zip"
+hash-format = "sha512"
+hash = "ce89573c5e5364ebcab978f15d5a7a34145eb0faa989f84589c6d9e3eb2549c13fa7dde86193f5dc4477d2cd0ae9f8c20264b8b3ee197d5612b239d0ab87add9"
+
+[update]
+[update.modrinth]
+mod-id = "YAVTU8mK"
+version = "bQvLff4B"

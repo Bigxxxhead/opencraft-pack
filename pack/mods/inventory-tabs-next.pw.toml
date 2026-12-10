@@ -1,0 +1,13 @@
+name = "Inventory Tabs Next"
+filename = "InventoryTabs-26.3-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9ERgRKUo/versions/QqygTdN7/InventoryTabs-26.3-1.0.1.jar"
+hash-format = "sha512"
+hash = "fe6fcd422513ec77efb4d354919542d861999f3c70625299043b2ae81547240a7465a6914ec3fa801fce493fa111050e0f641768a814a0d6f1304b014eea4095"
+
+[update]
+[update.modrinth]
+mod-id = "9ERgRKUo"
+version = "QqygTdN7"

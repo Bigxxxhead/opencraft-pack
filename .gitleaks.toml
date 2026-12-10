@@ -1,0 +1,3 @@
+# Homelab-Konfiguration fehlt auf diesem Rechner; Standardregeln von gitleaks
+[extend]
+useDefault = true

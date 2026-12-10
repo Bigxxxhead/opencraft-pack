@@ -1,0 +1,13 @@
+name = "Tightfire"
+filename = "tightfire-26.3-1.0-SNAPSHOT.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jExZM2Rj/versions/Y8GaTG03/tightfire-26.3-1.0-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "b14f7fe7ccc3b23d93566deceb60ef44af7b6a6781bba57decfd82ed30c14d10a8d607482435ad713a9a7ccc0605a9c6d789594627b4bb23d98a5065dfa8653d"
+
+[update]
+[update.modrinth]
+mod-id = "jExZM2Rj"
+version = "Y8GaTG03"

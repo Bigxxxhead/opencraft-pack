@@ -1,0 +1,13 @@
+name = "OpenCraft"
+author = "Bighead"
+version = "2.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d8d02676b8482b1393d026573705f5d2ee46aaca0325d8f1e394b8c17caf31c1"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "26.3"
