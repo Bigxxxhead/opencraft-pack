@@ -15,7 +15,7 @@
   "fishingCinematicEnabled": true,
   "fishingCinematicThresholdSeconds": 10,
   "chatVisibility": "VISIBLE",
-  "enableMusic": true,
+  "enableMusic": false,
   "musicMode": "VANILLA",
   "customMusicDirectory": "",
   "menuKey1": 64,
