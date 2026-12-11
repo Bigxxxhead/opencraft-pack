@@ -2,7 +2,7 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 
-## Mods im Pack (143)
+## Mods im Pack (144)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -128,6 +128,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Stack Refill](https://modrinth.com/project/stack-refill) | 26.3.0-6.2-fabric+forge+neo | Client + Server | neu | 📚 Automatically refills the player's hand when using the final item if a replacement exists. |
 | [Status Effect Bars](https://modrinth.com/project/status-effect-bars) | 1.0.12 | Client |  | Adds customizable bars to the status effects overlay to show the remaining duration of effects. |
 | [Streams Reflowing](https://modrinth.com/project/streams-reflowing) | 2.17.5 | Client + Server | neu | Adds beautiful flowing streams to your world. |
+| [Studious Keybinds](https://www.curseforge.com/minecraft/mc-mods/studious-keybinds) | 1.0.3-beta.1 | Client | neu | Interaktive Tastatur im Steuerungsmenü |
 | [Subtle Effects](https://modrinth.com/project/subtle-effects) | 1.15.3 | Client + Server | neu | Adding many new subtle details through particles and a few sounds |
 | [SuperMartijn642's Config Lib](https://modrinth.com/project/supermartijn642s-config-lib) | 1.1.8a-fabric-mc26.3 | Client |  | Config Lib makes dealing with config files just a bit easier. |
 | [Talking Heads](https://modrinth.com/project/talkingheads) | 1.1.4+26.3+fabric | Client | neu | Client-side Addon for Plasmo Voice & Simple Voice Chat, that scales player heads when they're talking. |

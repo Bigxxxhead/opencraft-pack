@@ -1086,6 +1086,11 @@ hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
 metafile = true
 
 [[files]]
+file = "mods/studious-keybinds.pw.toml"
+hash = "420a59d6942a790cfb74745140b0c15fdd4974d14b366c033e9fc2791b82ff6c"
+metafile = true
+
+[[files]]
 file = "mods/subtle-effects.pw.toml"
 hash = "17f407c246c153e1b1fe5719ba5260a7bbecbf4b91cd8b989cdd028b12e578c7"
 metafile = true
