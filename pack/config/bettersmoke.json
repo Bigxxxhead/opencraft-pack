@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "windStrength": 1.0,
+  "gustStrength": 1.0,
+  "rainWindMultiplier": 1.6,
+  "thunderWindMultiplier": 2.2,
+  "particleLifetimeMultiplier": 1.0,
+  "clusterScaleMultiplier": 1.0,
+  "windDirection": -999.0,
+  "turbulenceStrength": 1.0,
+  "riseSpeed": 1.0,
+  "smokeSpread": 1.0,
+  "soulCampfireTint": 1.0
+}

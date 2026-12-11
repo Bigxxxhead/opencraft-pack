@@ -29,6 +29,14 @@ file = "config/armorposer-common.toml"
 hash = "fbe4f19b30850bc1058a493b5ce7068fbb683319566fe0e2fa59501069ee489e"
 
 [[files]]
+file = "config/betterf3.json"
+hash = "7777817c8777e5da79fdcedf1a1b7df1b20b6edcb881c578305c8d06ea12399f"
+
+[[files]]
+file = "config/bettersmoke.json"
+hash = "0e75d20c5eda65a36bb2fbffe77b2b1b93d3779d8aed377419cb4829efdecf10"
+
+[[files]]
 file = "config/bigsignwriter/config.json"
 hash = "d1bdb59b450b12a349a78a997419f88be66fb0c744c55389e4ea0c2d46996bc3"
 
@@ -51,6 +59,14 @@ hash = "f27dd24a48670644f97cc1e65b4016e856a3e17f162c17c148b4431386f83ab4"
 [[files]]
 file = "config/camerautils/camerautils.properties"
 hash = "a99357beb692d7a8c710fa146eaf67f409b4198c72706794012204549f0f0739"
+
+[[files]]
+file = "config/chat_heads.json5"
+hash = "36180659227c696c870a09fd57b4a499e015243c98ae0fdc98a3cd232184278d"
+
+[[files]]
+file = "config/chesttracker.json5"
+hash = "58aa53570cd03c030c4a832851c93080db3b53621cbf0a27255843acb451349d"
 
 [[files]]
 file = "config/cinematiczoom.json"
@@ -87,6 +103,10 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 [[files]]
 file = "config/e4mc/e4mc.toml"
 hash = "d5eae891d3f22d57f8de6c71458da8d6b49370ac21efb5a4349469efb7dbf9fe"
+
+[[files]]
+file = "config/eg_entity_outlines.json"
+hash = "4e87161f080533fdf5c114a8f77728c3f3e53c83136733afa01b2ad9c16d90f9"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -147,6 +167,10 @@ hash = "5ffc16323d76f78df6eaa05f822670a4b7327c5e1b70b08fc2c854d73a2d6b07"
 [[files]]
 file = "config/herenthere.json"
 hash = "0a6b5b0e6d0820dd237e464956a3414ab6f8b0db845f7aa3e39520be0c8cca51"
+
+[[files]]
+file = "config/hotbarslotcycling-client.toml"
+hash = "ed8c56ceeeddecf1d9a8d67ed624e06153243ff12807ff2b49b946d33956ca91"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -323,6 +347,10 @@ hash = "7bd22afbe95d23adf35c469c38cbf136ef3b48927fb2b30253e3818b594963e3"
 [[files]]
 file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
+
+[[files]]
+file = "config/smoothswapping.json"
+hash = "bf2c6eedda8ed345bd44ced2e00fa3f4baea52aec197e3d0ae18d6a8cedf750e"
 
 [[files]]
 file = "config/smoothtexturefix.json"
