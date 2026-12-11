@@ -1,8 +1,8 @@
 {
   "configVersion": 15,
-  "helmetOpacity": 1.0,
-  "chestOpacity": 1.0,
-  "legsOpacity": 1.0,
+  "helmetOpacity": 0.0,
+  "chestOpacity": 0.0,
+  "legsOpacity": 0.0,
   "bootsOpacity": 1.0,
   "helmetGlint": true,
   "chestGlint": true,
@@ -141,21 +141,24 @@
         "minecraft:shield": {
           "displayName": "Shield",
           "shouldIgnore": false
+        },
+        "minecraft:trident": {
+          "displayName": "Dreizack",
+          "shouldIgnore": false
         }
       }
     }
   },
   "showSettingsInSkinCustomization": false,
   "settingsScreenLocation": "OPTIONS_SCREEN",
-  "inCombatUseDefaultModel": false,
+  "inCombatUseDefaultModel": true,
   "hiddenModelBehaviour": "KEEP",
   "showShieldWhenBlocking": false,
-  "disableArmorHiderOnInvisibility": false,
+  "disableArmorHiderOnInvisibility": true,
   "individualConfigurations": {},
   "useGlobalOverrideForAllPlayers": false,
   "irisDitheringScale": 16,
   "irisDitherPhases": 16,
   "irisDitherResCap": 2048,
-  "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
-  "playerName": "Bxixghead"
+  "irisPartialTransparencyMode": "TEMPORAL_DITHERING"
 }

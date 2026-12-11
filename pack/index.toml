@@ -18,7 +18,8 @@ hash = "72187bd38d440a32292874db3d17e530537e143794f8635802af838d5f41b01f"
 
 [[files]]
 file = "config/armor-hider.json"
-hash = "cde3810a89a4d8dc9c2569ef57a4b3e2791286884884efe96c261747a1767728"
+hash = "0d64b976ac96a0dca15afbb8f181f34569a9d889e14cde145c0ff5c38342d6d5"
+preserve = true
 
 [[files]]
 file = "config/armorposer-client.toml"
@@ -78,7 +79,8 @@ hash = "2d4fb0ac46c663910665cc022121de11c7ceab123ed5cfa885cea8b828e43958"
 
 [[files]]
 file = "config/do_a_barrel_roll-client.json"
-hash = "ee32faf303d3beaff76ee54091bc95788048046b6e948ea7795d1eb34f365607"
+hash = "979e8d79ab6f2860180fc72aa950dbc12dc08351b14ba40161fa49c20cc0b77a"
+preserve = true
 
 [[files]]
 file = "config/do_a_barrel_roll-server.json"
@@ -142,7 +144,8 @@ hash = "2b3245d89320e463a3894554d9f78d5e59cd643cd789182d4618c358108d506f"
 
 [[files]]
 file = "config/gammautils.json"
-hash = "090400f1c6b3bc3ed7a9565c6c091b9ff2a224f2fce3dd6c2f78025f1baf99b1"
+hash = "5ffc16323d76f78df6eaa05f822670a4b7327c5e1b70b08fc2c854d73a2d6b07"
+preserve = true
 
 [[files]]
 file = "config/herenthere.json"
@@ -158,7 +161,8 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "9231baf0858a61e8d99c77638d3b379000a495ced44f8a5396110ab5beef21b1"
+hash = "8f0c89d87725257192be8695821802a52155057b7208f02389147aed817635e3"
+preserve = true
 
 [[files]]
 file = "config/irisSearchSettings.toml"
@@ -210,7 +214,8 @@ hash = "e1926f1476da771ef32c4b02379a96d3ba5ca0f4b1dd5cfe449fb8ea0ce4c7c4"
 
 [[files]]
 file = "config/make_bubbles_pop.json"
-hash = "2266b2e507e4dcea55fb1a53be33690efc8c1fe4ce7a559a98a29fecac2069c4"
+hash = "b37f6bdc843cb4ec4ce57d688c6395b19d02b938c81ec0f001192d3c0985029a"
+preserve = true
 
 [[files]]
 file = "config/malilib.json"
@@ -273,12 +278,16 @@ file = "config/modpack_defaults/config/peek/peek.properties"
 hash = "324a5597ad4ab13c792a3e286370b69519228528cc41eebc99620dfe61bc7871"
 
 [[files]]
+file = "config/modpack_defaults/config/voxy-config.json"
+hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
+
+[[files]]
 file = "config/modpack_defaults/config/xaero/minimap/profiles/default.cfg"
-hash = "f9ce478a7263a91a9234e4b6414fce1e4b1a62968350d0557d594d1ff78bab74"
+hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "292ded52484969be52dbdf434313885e980bd69f9aeee33502dd1d16efe86ee9"
+hash = "31e244b9a4120bf689b289b30d8b0c16bc27456c09f8df0abe28178d23c27baf"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -310,11 +319,13 @@ hash = "e640a0284af42c946e5495440466beae329f32f9b7aa068a9d1d51559b9624f8"
 
 [[files]]
 file = "config/scribble.client.json"
-hash = "017e416a97f3197103c91fbf04742089810f3162dd7afcc8215579a44a4cb186"
+hash = "49f2ca900240f2c3d831a682439d10083276256590b9c558cf13052f50286276"
+preserve = true
 
 [[files]]
 file = "config/simplefog.json"
-hash = "08c24effa4b7a1d25f9d370f0197016bfb56cc2078a45c0154330db551ece085"
+hash = "7bd22afbe95d23adf35c469c38cbf136ef3b48927fb2b30253e3818b594963e3"
+preserve = true
 
 [[files]]
 file = "config/skinlayers.json"
@@ -430,11 +441,13 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "f9ce478a7263a91a9234e4b6414fce1e4b1a62968350d0557d594d1ff78bab74"
+hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "c3beedcfb37500a926bfe2377f1f5779b514866c6a094e0eb558701c7132d918"
+hash = "be7a16ed79ccd62631f125daf41d5fbea0e7257704d44b72126cb3aed1b9e19d"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"

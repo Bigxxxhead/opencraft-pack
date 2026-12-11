@@ -40,7 +40,7 @@
   },
   "nightVision": {
     "enabled": false,
-    "value": 100.0,
+    "value": 0.0,
     "toggledNightVision": 100,
     "updateToggle": false,
     "nightVisionStep": 2,

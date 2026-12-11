@@ -8,11 +8,11 @@
       "momentum_based_mouse": false,
       "momentum_mouse_deadzone": 0.2,
       "show_momentum_widget": true,
-      "activation_behaviour": "VANILLA",
+      "activation_behaviour": "HYBRID",
       "disable_when_submerged": true
     },
     "hud": {
-      "show_horizon": false
+      "show_horizon": true
     },
     "banking": {
       "enable_banking": true,
