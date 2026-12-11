@@ -19,7 +19,6 @@ hash = "72187bd38d440a32292874db3d17e530537e143794f8635802af838d5f41b01f"
 [[files]]
 file = "config/armor-hider.json"
 hash = "0d64b976ac96a0dca15afbb8f181f34569a9d889e14cde145c0ff5c38342d6d5"
-preserve = true
 
 [[files]]
 file = "config/armorposer-client.toml"
@@ -80,7 +79,6 @@ hash = "2d4fb0ac46c663910665cc022121de11c7ceab123ed5cfa885cea8b828e43958"
 [[files]]
 file = "config/do_a_barrel_roll-client.json"
 hash = "979e8d79ab6f2860180fc72aa950dbc12dc08351b14ba40161fa49c20cc0b77a"
-preserve = true
 
 [[files]]
 file = "config/do_a_barrel_roll-server.json"
@@ -145,7 +143,6 @@ hash = "2b3245d89320e463a3894554d9f78d5e59cd643cd789182d4618c358108d506f"
 [[files]]
 file = "config/gammautils.json"
 hash = "5ffc16323d76f78df6eaa05f822670a4b7327c5e1b70b08fc2c854d73a2d6b07"
-preserve = true
 
 [[files]]
 file = "config/herenthere.json"
@@ -162,7 +159,6 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "8f0c89d87725257192be8695821802a52155057b7208f02389147aed817635e3"
-preserve = true
 
 [[files]]
 file = "config/irisSearchSettings.toml"
@@ -194,7 +190,7 @@ hash = "b5e27af23923bb4228e5a674d563c21e61ae5eabe9e60a1275426d5fff976e32"
 
 [[files]]
 file = "config/litematica.json"
-hash = "238d5c9c0179b6db1f8da5e6a4fdf119717cf0e3bf6ca6a975262a98afa064d8"
+hash = "76f0c2d41f5523483265ce58b4c9aea44d148bab779d871ee4f3b23cf6d20d84"
 
 [[files]]
 file = "config/litematica/litematica_New World.json"
@@ -215,7 +211,6 @@ hash = "e1926f1476da771ef32c4b02379a96d3ba5ca0f4b1dd5cfe449fb8ea0ce4c7c4"
 [[files]]
 file = "config/make_bubbles_pop.json"
 hash = "b37f6bdc843cb4ec4ce57d688c6395b19d02b938c81ec0f001192d3c0985029a"
-preserve = true
 
 [[files]]
 file = "config/malilib.json"
@@ -287,7 +282,7 @@ hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "31e244b9a4120bf689b289b30d8b0c16bc27456c09f8df0abe28178d23c27baf"
+hash = "9c4f573e41e142de8fd3ab377e0df485a064f7b31b3c5b91cf42e0373539ec2e"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -320,12 +315,10 @@ hash = "e640a0284af42c946e5495440466beae329f32f9b7aa068a9d1d51559b9624f8"
 [[files]]
 file = "config/scribble.client.json"
 hash = "49f2ca900240f2c3d831a682439d10083276256590b9c558cf13052f50286276"
-preserve = true
 
 [[files]]
 file = "config/simplefog.json"
 hash = "7bd22afbe95d23adf35c469c38cbf136ef3b48927fb2b30253e3818b594963e3"
-preserve = true
 
 [[files]]
 file = "config/skinlayers.json"
@@ -408,6 +401,10 @@ file = "config/viafabricplus/viaversion.yml"
 hash = "6debf7595628289d4d445a48032473c45499b12102515327e3946252599876eb"
 
 [[files]]
+file = "config/voxy-config.json"
+hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
+
+[[files]]
 file = "config/xaero/lib/client.cfg"
 hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
 
@@ -442,12 +439,10 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
 hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
-preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 hash = "be7a16ed79ccd62631f125daf41d5fbea0e7257704d44b72126cb3aed1b9e19d"
-preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -1208,6 +1203,10 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "2eab932dd5793bbbba9959eb0924d386e0705e96d58b8f6249cd75804c713c18"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "9c4f573e41e142de8fd3ab377e0df485a064f7b31b3c5b91cf42e0373539ec2e"
 
 [[files]]
 file = "resourcepacks/Redstone Tweaks 2.5.6.zip.rpo"

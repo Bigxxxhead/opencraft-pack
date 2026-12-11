@@ -164,7 +164,7 @@
       "keys": ""
     },
     "openGuiMainMenu": {
-      "keys": "M"
+      "keys": "COMMA"
     },
     "openGuiMaterialList": {
       "keys": "M,L"
@@ -200,7 +200,7 @@
       "keys": "M,MOUSE_MIDDLE"
     },
     "renderInfoOverlay": {
-      "keys": "I"
+      "keys": ""
     },
     "renderOverlayThroughBlocks": {
       "keys": "RIGHT_CONTROL"
