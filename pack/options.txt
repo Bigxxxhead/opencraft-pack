@@ -17,7 +17,7 @@ preferredGraphicsBackend:"default"
 graphicsPreset:"fancy"
 prioritizeChunkUpdates:1
 fullscreen:true
-exclusiveFullscreen:true
+exclusiveFullscreen:false
 macFullscreenMenuVisibility:false
 guiScale:0
 debugGuiScale:0
