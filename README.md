@@ -279,7 +279,7 @@ voxy-server-side:ETxYoOtv
 - **AutoSwitch** entfernt, **Voxy** aktiviert (Plan).
 - **Blockprüfung:** eigene Blöcke oder Items außer den zwei Kompassen: Streams Reflowing (Block `stream`), Fast Item Frames (Rahmen als Blöcke), Horseman (Item `copper_horn`). Am 2026-12-10 entschieden: alle drei bleiben. Wird einer davon später entfernt, gehen seine Blöcke und Items verloren, bei Horseman und Dungeons and Taverns auch deren Entities und Spawn-Eier.
 - **Dungeons and Taverns** liegt auf Server und Client, weil die Modelle für Karten und Schlüssel im Jar stecken.
-- **Tasten:** Schema aus 1.1.0 unverändert, neue Mods behalten ihre eigenen Standardtasten. Konflikte und `/wp_gui` am Testclient prüfen.
+- **Tasten:** Das Pack gibt keine Tasten vor (seit 2026-12-11), jede Mod behält ihre eigenen Standardtasten.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 

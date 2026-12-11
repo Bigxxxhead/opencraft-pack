@@ -77,10 +77,6 @@ file = "config/coolrain.json"
 hash = "2d4fb0ac46c663910665cc022121de11c7ceab123ed5cfa885cea8b828e43958"
 
 [[files]]
-file = "config/defaultoptions/keybindings.txt"
-hash = "2dab0ebafc621fdc9d5a76a34df518d217393c35e398c3c17d461c08e81f88c5"
-
-[[files]]
 file = "config/do_a_barrel_roll-client.json"
 hash = "ee32faf303d3beaff76ee54091bc95788048046b6e948ea7795d1eb34f365607"
 
