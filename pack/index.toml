@@ -29,6 +29,11 @@ file = "config/armorposer-common.toml"
 hash = "fbe4f19b30850bc1058a493b5ce7068fbb683319566fe0e2fa59501069ee489e"
 
 [[files]]
+file = "config/axiom/axiom.json"
+hash = "e55b9d85b79011bcf08989aa3d1f476fbca641a976dc0fc7bc04ff2f940a2d56"
+preserve = true
+
+[[files]]
 file = "config/betterf3.json"
 hash = "7777817c8777e5da79fdcedf1a1b7df1b20b6edcb881c578305c8d06ea12399f"
 
@@ -301,12 +306,8 @@ file = "config/modpack_defaults/config/voxy-config.json"
 hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
 
 [[files]]
-file = "config/modpack_defaults/config/xaero/minimap/profiles/default.cfg"
-hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
-
-[[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "9d0ace7cf744386d50dad4bdd9890bd585d5cce302e429982173dd92fd3e6f84"
+hash = "f526dfadd60f6b62ec408ae59f99497084d971784699d9a3414cf9f837a51e09"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -431,78 +432,6 @@ hash = "6debf7595628289d4d445a48032473c45499b12102515327e3946252599876eb"
 [[files]]
 file = "config/voxy-config.json"
 hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
-
-[[files]]
-file = "config/xaero/lib/client.cfg"
-hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
-
-[[files]]
-file = "config/xaero/lib/common.cfg"
-hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
-
-[[files]]
-file = "config/xaero/lib/profiles/default.cfg"
-hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
-
-[[files]]
-file = "config/xaero/lib/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaero/minimap/client.cfg"
-hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
-
-[[files]]
-file = "config/xaero/minimap/common.cfg"
-hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
-
-[[files]]
-file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "9ddffddd12c7435326e3ac5b2a2f782e9eb50a0ef08465802d7ce99ecc0488ad"
-
-[[files]]
-file = "config/xaero/minimap/default_radar_categories_server.json"
-hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
-
-[[files]]
-file = "config/xaero/minimap/profiles/default.cfg"
-hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
-
-[[files]]
-file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "be7a16ed79ccd62631f125daf41d5fbea0e7257704d44b72126cb3aed1b9e19d"
-
-[[files]]
-file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
-
-[[files]]
-file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaero/world-map/client.cfg"
-hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
-
-[[files]]
-file = "config/xaero/world-map/common.cfg"
-hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
-
-[[files]]
-file = "config/xaero/world-map/profiles/default.cfg"
-hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
-
-[[files]]
-file = "config/xaero/world-map/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaerohud.txt"
-hash = "cece60604b8de5e978141c981c1ed85227c8f30697a513869012b06dd15fcf02"
-
-[[files]]
-file = "config/xaeropatreon.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/yacl.json5"
@@ -700,6 +629,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "37b073599d01c9e6dd418a83eddbd4e109eae16dffc603a1123a1eb9c66ed135"
+metafile = true
+
+[[files]]
+file = "mods/diorama.pw.toml"
+hash = "b626a78f6f4216645bab952058cfa69cc3a29acad916ee7d620970813d8cb09d"
 metafile = true
 
 [[files]]
@@ -1220,16 +1154,6 @@ metafile = true
 [[files]]
 file = "mods/wind_boost_enchant.pw.toml"
 hash = "a16f78bd6757de86be97b0f585e9748eed6582ae2f36121372badea758c3b499"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-minimap.pw.toml"
-hash = "2370e1441f428ef911b96cb4511c938a7a327a2fa97045949c5530da1c0635e8"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "e64b0d3e2bab7c261fa936c79c7b33baba9d8b16ac5171e8687ba71094903629"
 metafile = true
 
 [[files]]

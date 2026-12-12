@@ -2,7 +2,7 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 
-## Mods im Pack (147)
+## Mods im Pack (146)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Datapack Archive](https://modrinth.com/project/v-datapack-archive) | 1.0.0+mod | Client + Server |  | Datapack Archive |
 | [Debugify](https://modrinth.com/project/debugify) | 26.3.0.0 | Client | neu | Fixes Minecraft bugs found on the bug tracker |
 | [Default Options](https://modrinth.com/project/default-options) | 26.3.0.1+fabric-26.3 | Client |  | Ship default options or keybinds without having to overwrite an existing options.txt. |
+| [Diorama](https://modrinth.com/project/diorama-map) | 0.13.0+26.3 | Client | neu | Minimap und Weltkarte, schräg gezeichnet. Ersetzt Xaero's (Tasten M, B, U gleich; alte Xaero-Wegpunkte in Diorama importieren). |
 | [Do a Barrel Roll](https://modrinth.com/project/do-a-barrel-roll) | 3.8.5+26.3-fabric | Client + Server |  | Microsoft flight simulator for Minecraft elytras. |
 | [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) | 6.2.0+mod | Client + Server | neu | A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world. |
 | [Durability Tooltip](https://modrinth.com/project/durability-tooltip) | 1.2.0a-fabric-mc26.3 | Client |  | Durability Tooltip shows you the durability of an item! |
@@ -149,8 +150,6 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Voxy Server Side](https://modrinth.com/project/voxy-server-side) | 0.24.0 | Client + Server | neu | Render distant Voxy LODs on servers |
 | [Waystones](https://modrinth.com/project/waystones) | 26.3.0.1+fabric-26.3 | Client + Server |  | Teleport from waystone to waystone or craft magical scrolls to warp. |
 | [Wind Boost Enchantment](https://modrinth.com/project/wind_boost_enchant) | v2.3+mod | Client + Server |  | Allows one to Enchant the Harness with a Custom Enchant to make Happy Ghasts Faster |
-| [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) | fabric-26.3-26.6.0 | Client + Server |  | Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked. |
-| [Xaero's World Map](https://modrinth.com/project/xaeros-world-map) | fabric-26.3-1.47.0 | Client + Server |  | Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap. |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) | 3.9.7+26.3-fabric | Client + Server |  | A builder-based configuration library for Minecraft! |
 | [Zoomify (Zoom)](https://modrinth.com/project/zoomify) | 2.16.3+26.3 | Client |  | A zoom mod with infinite customizability. |
 
@@ -282,6 +281,7 @@ voxy-server-side:ETxYoOtv
 - **AutoSwitch** entfernt, **Voxy** aktiviert (Plan).
 - **Blockprüfung:** eigene Blöcke oder Items außer den zwei Kompassen: Streams Reflowing (Block `stream`), Fast Item Frames (Rahmen als Blöcke), Horseman (Item `copper_horn`). Am 2026-12-10 entschieden: alle drei bleiben. Wird einer davon später entfernt, gehen seine Blöcke und Items verloren, bei Horseman und Dungeons and Taverns auch deren Entities und Spawn-Eier.
 - **Dungeons and Taverns** liegt auf Server und Client, weil die Modelle für Karten und Schlüssel im Jar stecken.
+- **Axiom-Tasten:** nur als Vorgabe: Minecraft-Tasten in `config/modpack_defaults/options.txt` (Default Options), Axiom-eigene Tasten in `config/axiom/axiom.json` (`preserve = true`, wird nur angelegt, nie überschrieben). Überschreibt bei niemandem etwas.
 - **Tasten und Einstellungen:** `pack/options.txt` überschreibt beim Update einmal bei allen die Spieleinstellungen samt Tasten (ohne Schleichen, Sprinten, Hotbar 1). Jede Änderung an der Datei überschreibt erneut; wird sie aus dem Pack entfernt, löscht der Updater sie bei den Spielern.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.

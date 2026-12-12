@@ -1,0 +1,13 @@
+name = "Diorama"
+filename = "diorama-0.13.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "516d1b9808b7dc15d5b5aabc03ffda00d157172c429e61c8635a0074cc4e4f28ade59fc10af52c5d371ed308107cbc88b6ba93fdd49b2593b4f93cdc63ebacf2"
+
+[update]
+[update.modrinth]
+mod-id = "kwpTgbCk"
+version = "cHBVFOad"
