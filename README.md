@@ -2,13 +2,14 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 
-## Mods im Pack (144)
+## Mods im Pack (147)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
 | [3D Skin Layers](https://modrinth.com/project/3dskinlayers) | 1.11.3 | Client |  | Render the player skin layer in 3d! |
 | [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) | 3.3.11-fabric-26.3 | Client |  | EMF is an, OptiFine format, Custom Entity Model replacement mod available for Fabric and Forge. |
 | [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) | 7.2.5-fabric-26.3 | Client |  | Emissive, Random & Custom texture support for entities in resourcepacks just like Optifine but for Fabric |
+| [Accurate Block Placement Reborn](https://modrinth.com/project/accurate-block-placement-reborn) | 1.4.9 | Client | neu | Makes block placement smarter by timing it for you. |
 | [AppleSkin](https://modrinth.com/project/appleskin) | 3.0.10+mc26.3 | Client + Server |  | Food/hunger-related HUD improvements |
 | [Armor Hider](https://modrinth.com/project/zannaghs-armor-hider) | fab-26.3-0.14.4 | Client + Server |  | Hide or adjust the transparency of armor, glint, and offhand items - with full multiplayer sync. |
 | [Armor Poser](https://modrinth.com/project/armor-poser) | 16.0.1 (beta) | Client + Server |  | Adds a GUI for armor stands in which you can configure it's pose and other properties |
@@ -24,6 +25,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Boat Item View](https://modrinth.com/project/boat-item-view) | 26.3-0.0.10-fabric | Client |  | See your held items as you row your boat! |
 | [Bobby](https://modrinth.com/project/bobby) | 5.2.16+mc26.3 | Client |  | Allows for render distances greater than the server's view-distance |
 | [Bookshelf Inspector](https://modrinth.com/project/bookshelf-inspector) | 2.4+26.3 | Client + Server | neu | Inspect any book in a chiseled bookshelf. |
+| [Bridging Mod](https://modrinth.com/project/bridging-mod) | 2.7.1+26.3.fabric | Client | neu | Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks |
 | [Bundles Beyond](https://modrinth.com/project/bundles-beyond) | 1.7+26.3+fabric | Client |  | Allows you to access every item in the bundle beyond the vanilla 12 item limit. |
 | [CalcMod](https://modrinth.com/project/calcmod) | 1.6.0+fabric.26.3 | Client + Server |  | A calculator in your chat with shortcuts designed for Minecraft |
 | [Camera Utils](https://modrinth.com/project/camera-utils) | fabric-1.1.2+26.3 (beta) | Client |  | Helpful camera utilities |
@@ -135,6 +137,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [TCDCommons API](https://modrinth.com/project/tcdcommons) | 5.10.0+fn-26.3 | Client + Server | neu | TheCSDev's personal library mod for the Minecraft modding environment. |
 | [Text Effects](https://modrinth.com/project/text-effects) | 0.0.5+26.3 | Client |  | Wonky text effects integrated into vanilla components |
 | [Text Placeholder API](https://modrinth.com/project/placeholder-api) | 3.2.0+26.3 | Client + Server |  | Placeholder and Text manipulation library for your Minecraft mods. |
+| [Texture Builder](https://modrinth.com/project/texture-builder) | 1.1.0 | Client | neu | PA9 Texture Builder is a client-side Fabric mod for Minecraft Java Edition 26.4 that automates weighted block texture variation while building, working in survival, creative, and vanilla multiplayer. |
 | [Tightfire](https://modrinth.com/project/tightfire) | 1.0-SNAPSHOT | Client |  | Makes fire render tighter against blocks like slabs and fences |
 | [Time & Weather Changer](https://modrinth.com/project/time-weather-changer) | 1.3.5+26.3-fabric | Client |  | A lightweight timechanger, which allows you to change the client-side time and weather |
 | [uku's Armor HUD](https://modrinth.com/project/ukus-armor-hud) | 0.14.0+mc26.3-fabric | Client |  | Minimalist vanilla-like widget to display your armor items and their durability. Forked by uku. |

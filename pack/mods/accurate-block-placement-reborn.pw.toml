@@ -1,0 +1,13 @@
+name = "Accurate Block Placement Reborn"
+filename = "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kzwxhsjp/versions/wwJBKQ1d/AccurateBlockPlacement-Reborn-1.4.9%2Bmc-26.3-26.4.jar"
+hash-format = "sha512"
+hash = "4e7990146a5a231de07fa79f732dd3ab2093ce46eacd791402c051c37389101e7ec89be6286768bf1ff6212353fec320c277c88601d0de3db9ca6ec1e04e5f63"
+
+[update]
+[update.modrinth]
+mod-id = "kzwxhsjp"
+version = "wwJBKQ1d"

@@ -518,6 +518,11 @@ hash = "d948339327bc53e47c9133f0ec00db69d37a804d1bd35de20421344cdc6df94b"
 metafile = true
 
 [[files]]
+file = "mods/accurate-block-placement-reborn.pw.toml"
+hash = "7eeeb37d53b65a6b1a5a8f3cccdd5ad447aaa12d3d74885184212babfc2279f6"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
 metafile = true
@@ -585,6 +590,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-inspector.pw.toml"
 hash = "3250bbef8f56ee9f281b5f82c25ff2d7da658873cb33e3db6e84b231a358d0f5"
+metafile = true
+
+[[files]]
+file = "mods/bridging-mod.pw.toml"
+hash = "0c56d3d5d7c45dc3c301865b1d34b97129a03f230026a6b10cb053d804e6089b"
 metafile = true
 
 [[files]]
@@ -1145,6 +1155,11 @@ metafile = true
 [[files]]
 file = "mods/text-effects.pw.toml"
 hash = "4a4bff4e55946bd3ab01b1b28ee25ac0a4ece7161f8df5118e7d279efa85d481"
+metafile = true
+
+[[files]]
+file = "mods/texture-builder.pw.toml"
+hash = "bea20712872da9113d23bce050efec10eabfbd8f2732da6aa75d5d60ddd8dd4b"
 metafile = true
 
 [[files]]
