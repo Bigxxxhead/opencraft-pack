@@ -2,7 +2,7 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 
-## Mods im Pack (146)
+## Mods im Pack (147)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -100,6 +100,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Nature's Compass](https://modrinth.com/project/natures-compass) | 26.3-2.5.1-fabric | Client + Server | neu | Allows you to locate biomes anywhere in the world. |
 | [No Resource Pack Warnings](https://modrinth.com/project/no-resource-pack-warnings) | 1.5.0 | Client | neu | Disable warnings for outdated resource/data packs |
 | [Nvidium](https://modrinth.com/project/nvidium) | 0.4.4-beta7-26.3 (beta) | Client |  | Fast nvidia only rendering engine for sodium |
+| [OpenCraft Voxy Quiet](mods-src/voxy-quiet) | 1.0.0 | Client | neu | Eigener Mini-Mod: blendet Voxys Chat-Meldung `Failed to compile shader patch` aus, im Log bleibt sie |
 | [Particle Rain](https://modrinth.com/project/particle-rain) | v4.0.1+26.3-fabric | Client |  | Replaces weather with prettier particle effects |
 | [Peek](https://modrinth.com/project/peek) | fabric-1.6.0+26.3 (beta) | Client + Server |  | A Fabric mod that provides additional information about items and blocks |
 | [Pick Up Notifier](https://modrinth.com/project/pick-up-notifier) | 26.3.0 | Client | neu | Be notified about all the things you've just collected. |
@@ -273,7 +274,8 @@ voxy-server-side:ETxYoOtv
 
 ## Abweichungen und offene Punkte
 
-- **Voxy 0.2.20-beta** statt 0.2.21: 0.2.21 verlangt Sodium 0.9.3 oder neuer, Nvidium läuft nur mit 0.9.2.
+- **Voxy 0.2.20-beta** statt 0.2.21: 0.2.21 verlangt Sodium 0.9.3 oder neuer. Nvidium 0.4.4-beta8 läuft mit 0.9.3; für 0.9.4 ist das nicht geprüft.
+- **Voxy-Shadermeldung im End** (2026-12-13): Complementary r5.9.3 nutzt in `voxy_translucent` für das End die nicht deklarierte Variable `texCoord`. Voxy fällt für durchsichtige LODs auf den Standard-Shader zurück; nur die Chat-Meldung blendet der eigene Mod aus (`mods-src/voxy-quiet/`, Bau mit `build.sh`, danach `packwiz refresh`). r5.10.1 hilft unter 26.3 nicht (`inIceCaves` nicht deklariert). Bei jedem neuen Shaderpack im End prüfen; ist der Fehler behoben, Mod entfernen.
 - **Puzzles Lib 26.3.16** und **Easy Shulker Boxes 26.3.3**: neuere Fassungen verlangen Loader 0.20.0. Auf dem Server die Version-ID festnageln.
 - **Pick Up Notifier** (Fuzs) ersetzt den Item Pickup Notifier.
 - **Item Pickup Notifier entfernt**: die als 26.3 geführte Datei ist für Minecraft 1.21.10 gebaut (alte intermediary-Namen) und lädt beim Start selbst ein neues Jar von Modrinth in den Ordner `ashkiano-updates`. Nicht verwenden.
@@ -290,4 +292,4 @@ voxy-server-side:ETxYoOtv
 
 - packwiz (Stand `170b22d`, nightly.link), ZIP SHA-256: `c88e82070783d46dd38bb37be2157998a0fcc60f0c7db681bd194186c98268ad`
 - Export `OpenCraft_2.0.0.mrpack`, SHA-256: `0ff75f4ec0b8f7f12b7b5842bb748a5d0ddc69ec89188fb3764fa8f83e7800ba`
-- Jede Mod-Datei: SHA-512 in ihrer `.pw.toml`, beim Laden gegen Modrinth geprüft.
+- Jede Mod-Datei: SHA-512 in ihrer `.pw.toml`, beim Laden gegen Modrinth geprüft. Ausnahme: der eigene Mod, SHA-256 in `pack/index.toml`.

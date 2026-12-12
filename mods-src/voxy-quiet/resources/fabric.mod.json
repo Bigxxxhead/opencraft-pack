@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "opencraft_voxy_quiet",
+  "version": "1.0.0",
+  "name": "OpenCraft Voxy Quiet",
+  "description": "Hides Voxy's 'Failed to compile shader patch' chat message. The log still records it.",
+  "authors": ["Bighead"],
+  "environment": "client",
+  "mixins": ["opencraft_voxy_quiet.mixins.json"]
+}

@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "de.opencraft.voxyquiet",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LoggerMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
