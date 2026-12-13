@@ -160,5 +160,5 @@
   "irisDitheringScale": 16,
   "irisDitherPhases": 16,
   "irisDitherResCap": 2048,
-  "irisPartialTransparencyMode": "TEMPORAL_DITHERING"
+  "irisPartialTransparencyMode": "NONE"
 }

@@ -18,7 +18,7 @@ hash = "72187bd38d440a32292874db3d17e530537e143794f8635802af838d5f41b01f"
 
 [[files]]
 file = "config/armor-hider.json"
-hash = "0d64b976ac96a0dca15afbb8f181f34569a9d889e14cde145c0ff5c38342d6d5"
+hash = "5758cc528398a5f991a0796e9211d5ee1bc2d2050fe87b48db7251ec96b31655"
 
 [[files]]
 file = "config/armorposer-client.toml"
@@ -30,7 +30,7 @@ hash = "fbe4f19b30850bc1058a493b5ce7068fbb683319566fe0e2fa59501069ee489e"
 
 [[files]]
 file = "config/axiom/axiom.json"
-hash = "e55b9d85b79011bcf08989aa3d1f476fbca641a976dc0fc7bc04ff2f940a2d56"
+hash = "f2b0cbf8b597c1efa6888280f6fb1235c05ac5e5eefff65f6524877f32866816"
 preserve = true
 
 [[files]]
@@ -388,6 +388,10 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 [[files]]
 file = "config/spark/tmp/about.txt"
 hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "86cd1005b85d98df5eaecf541f6f95e8c939aa9bc8cb6c35104b2435b9bea4ef"
 
 [[files]]
 file = "config/timechanger.properties"

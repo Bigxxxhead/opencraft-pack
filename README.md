@@ -288,6 +288,20 @@ voxy-server-side:ETxYoOtv
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 
+## Chat-Hinweise beim Beitreten (2026-12-13)
+
+Drei Hinweise sind per Pack-Einstellung aus:
+
+| Hinweis | Datei | Wert | Bei Spielern, die die Datei schon haben |
+|---|---|---|---|
+| Armor Hider: Dithering | `config/armor-hider.json` | `irisPartialTransparencyMode: NONE` | kommt an: die Datei wird einmal ersetzt, eigene Armor-Hider-Einstellungen gehen zurück auf den Pack-Stand |
+| Streams Reflowing: Begrüßung | `config/streamsreflowing.properties` (neu im Pack) | `welcomeMessage=false` | kommt an: die Datei wird einmal ersetzt |
+| Axiom: Tipp zu `/axiomconfig` | `config/axiom/axiom.json` | `showOpenConfigTip: false` | **kommt nicht an** (`preserve = true`) |
+
+packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat, auch wenn der Spieler sie selbst geändert hat. Mit `preserve = true` legt er sie nur an, wenn sie fehlt.
+
+**Axiom-Tipp bei vorhandener Installation abschalten:** Spiel schließen, in `config/axiom/axiom.json` `"showOpenConfigTip": true` auf `false` setzen. Oder die Datei löschen: Beim nächsten Start kommt die Pack-Fassung, eigene Axiom-Tasten und Fensteranordnung gehen dabei verloren.
+
 ## Prüfsummen
 
 - packwiz (Stand `170b22d`, nightly.link), ZIP SHA-256: `c88e82070783d46dd38bb37be2157998a0fcc60f0c7db681bd194186c98268ad`

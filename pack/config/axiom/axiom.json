@@ -175,7 +175,7 @@
   "internal": {
     "nextUpdateNag": 0,
     "shownIntroduction": true,
-    "showOpenConfigTip": true,
+    "showOpenConfigTip": false,
     "showOpenContextMenuTip": false,
     "showOpenEditorTip": false,
     "completedTutorials": [
