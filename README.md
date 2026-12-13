@@ -213,6 +213,15 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [True Ending - Ender Dragon Overhaul](https://modrinth.com/project/true-ending) | 1.1.4d | Server | neu | An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation. |
 | [Very Many Players (Fabric)](https://modrinth.com/project/vmp-fabric) | 0.2.0+beta.7.238+26.3 (alpha) | Server | neu | A Fabric mod designed to improve server performance at high playercounts. |
 
+## Eigener Server-Mod (1, nicht im Pack)
+
+Kommt nicht über das Pack, sondern wie `diorama-pflicht` über den Ordner `mods/` am Server (infra-vps
+`configs/minecraft/compose.yaml`, Mount `./mods:/mods:ro`). Bau, Test, Logformat und Deploy: `mods-src/opencraft-eingabe/README.md`.
+
+| Name | Version | Seite | Stand | Zweck |
+|---|---|---|---|---|
+| [OpenCraft Eingabe](mods-src/opencraft-eingabe) | 1.0.0 | Server | neu | Eigener Mini-Mod: schreibt Dialog-Eingaben (`dynamic/custom`, Namensraum `opencraft`) mit Spielername, UUID und Nutzdaten als eine Zeile ins Server-Log (`OpenCraft-Eingabe …`), für den Melder: Freitext für „Problem melden“ und „Vorschlag“. Führt nichts aus, höchstens eine Eingabe je Spieler und Sekunde |
+
 ## Version-IDs für den Server
 
 In `compose.yaml` als `slug:versionId` eintragen, damit nichts ungeprüft nachrückt.
@@ -314,3 +323,4 @@ packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat,
 - packwiz (Stand `170b22d`, nightly.link), ZIP SHA-256: `c88e82070783d46dd38bb37be2157998a0fcc60f0c7db681bd194186c98268ad`
 - Export `OpenCraft_2.0.0.mrpack`, SHA-256: `0ff75f4ec0b8f7f12b7b5842bb748a5d0ddc69ec89188fb3764fa8f83e7800ba`
 - Jede Mod-Datei: SHA-512 in ihrer `.pw.toml`, beim Laden gegen Modrinth geprüft. Ausnahme: der eigene Mod, SHA-256 in `pack/index.toml`.
+- `opencraft-eingabe-1.0.0.jar` (Server, nicht im Pack, `build.sh` reproduzierbar), SHA-256: `cd8de263c6a94bb92120742df5f01d821372a156c0725b361555d472784937f5`
