@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "opencraft_polytone_fix",
+  "version": "1.0.0",
+  "name": "OpenCraft Polytone Fix",
+  "description": "Runs Polytone's logout cleanup on the render thread. Without it, every disconnect throws 'Rendersystem called from wrong thread' and the cleanup is skipped.",
+  "authors": ["Bighead"],
+  "environment": "client",
+  "mixins": ["opencraft_polytone_fix.mixins.json"]
+}

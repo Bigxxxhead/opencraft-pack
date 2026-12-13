@@ -2,7 +2,7 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 
-## Mods im Pack (147)
+## Mods im Pack (149)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -101,6 +101,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [No Resource Pack Warnings](https://modrinth.com/project/no-resource-pack-warnings) | 1.5.0 | Client | neu | Disable warnings for outdated resource/data packs |
 | [Nvidium](https://modrinth.com/project/nvidium) | 0.4.4-beta7-26.3 (beta) | Client |  | Fast nvidia only rendering engine for sodium |
 | [OpenCraft Biom-Namen](mods-src/biom-namen) | 1.0.0 | Client | neu | Eigener Mini-Mod nur mit Sprachdateien: Biomnamen für Terralith, Incendium, Nullscape (aus Sparkles von Stardust Labs) und Streams |
+| [OpenCraft Polytone Fix](mods-src/polytone-fix) | 1.0.0 | Client | neu | Eigener Mini-Mod: Polytone räumt beim Trennen vom Server im Render-Thread auf statt im Netzwerk-Thread (sonst jedes Mal `Rendersystem called from wrong thread`, Aufräumen bricht ab) |
 | [OpenCraft Voxy Quiet](mods-src/voxy-quiet) | 1.0.0 | Client | neu | Eigener Mini-Mod: blendet Voxys Chat-Meldung `Failed to compile shader patch` aus, im Log bleibt sie |
 | [Particle Rain](https://modrinth.com/project/particle-rain) | v4.0.1+26.3-fabric | Client |  | Replaces weather with prettier particle effects |
 | [Peek](https://modrinth.com/project/peek) | fabric-1.6.0+26.3 (beta) | Client + Server |  | A Fabric mod that provides additional information about items and blocks |
@@ -277,6 +278,7 @@ voxy-server-side:ETxYoOtv
 
 - **Voxy 0.2.20-beta** statt 0.2.21: 0.2.21 verlangt Sodium 0.9.3 oder neuer. Nvidium 0.4.4-beta8 läuft mit 0.9.3; für 0.9.4 ist das nicht geprüft.
 - **Voxy-Shadermeldung im End** (2026-12-13): Complementary r5.9.3 nutzt in `voxy_translucent` für das End die nicht deklarierte Variable `texCoord`. Voxy fällt für durchsichtige LODs auf den Standard-Shader zurück; nur die Chat-Meldung blendet der eigene Mod aus (`mods-src/voxy-quiet/`, Bau mit `build.sh`, danach `packwiz refresh`). r5.10.1 hilft unter 26.3 nicht (`inIceCaves` nicht deklariert). Bei jedem neuen Shaderpack im End prüfen; ist der Fehler behoben, Mod entfernen.
+- **Polytone-Fehler beim Trennen** (2026-12-13): Polytone 6.9.1 (neueste für 26.3) ruft `Polytone.onLogOut()` im Fabric-Ereignis `DISCONNECT` auf, das im Netty-Thread läuft, und gibt dort GPU-Puffer frei. Folge bei jedem Trennen seit 2026-12-11: `IllegalStateException: Rendersystem called from wrong thread`, Polytones Aufräumen bricht ab. Der eigene Mod (`mods-src/polytone-fix/`, Bau mit `build.sh`, danach `packwiz refresh`) verlegt den Aufruf auf den Render-Thread. Behebt Polytone das selbst, Mod entfernen.
 - **Puzzles Lib 26.3.16** und **Easy Shulker Boxes 26.3.3**: neuere Fassungen verlangen Loader 0.20.0. Auf dem Server die Version-ID festnageln.
 - **Pick Up Notifier** (Fuzs) ersetzt den Item Pickup Notifier.
 - **Item Pickup Notifier entfernt**: die als 26.3 geführte Datei ist für Minecraft 1.21.10 gebaut (alte intermediary-Namen) und lädt beim Start selbst ein neues Jar von Modrinth in den Ordner `ashkiano-updates`. Nicht verwenden.

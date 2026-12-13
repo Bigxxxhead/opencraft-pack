@@ -910,6 +910,10 @@ file = "mods/opencraft-biom-namen-1.0.0.jar"
 hash = "420d1fe318c79636bca190179197ab9ffe410cac91b695f1aa0f1a039086495f"
 
 [[files]]
+file = "mods/opencraft-polytone-fix-1.0.0.jar"
+hash = "82f8dbfcf9b465287ec00d7e49bd541ec4abd3da43613f156563283dd890be8d"
+
+[[files]]
 file = "mods/opencraft-voxy-quiet-1.0.0.jar"
 hash = "9ce385a679594df3d75be1548f753cf9ce32616ca9f09e77cb537a3b77663e46"
 

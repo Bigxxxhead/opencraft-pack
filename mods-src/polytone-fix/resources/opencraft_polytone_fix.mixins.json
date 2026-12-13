@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "de.opencraft.polytonefix",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["PolytoneMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
