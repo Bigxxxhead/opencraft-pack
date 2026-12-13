@@ -1,0 +1,1 @@
+/dialog show @s {type:"multi_action",title:"Eingabe-Test",inputs:[{type:"text",key:"text",label:"Text",max_length:256,multiline:{}}],actions:[{label:"Senden",action:{type:"dynamic/custom",id:"opencraft:problem"}}]}

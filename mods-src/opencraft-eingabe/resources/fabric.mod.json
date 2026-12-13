@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "opencraft_eingabe",
+  "version": "1.0.0",
+  "name": "OpenCraft Eingabe",
+  "description": "Writes dialog actions in the opencraft namespace (dynamic/custom) with player name, UUID and payload as one line to the server log, for the OpenCraft Melder. Executes nothing, sends nothing.",
+  "authors": ["Bighead"],
+  "environment": "server",
+  "mixins": ["opencraft_eingabe.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

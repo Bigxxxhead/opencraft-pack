@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.opencraft.eingabetest.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "server": ["TickMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

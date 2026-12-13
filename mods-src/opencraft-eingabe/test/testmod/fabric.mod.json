@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "opencraft_eingabe_test",
+  "version": "1.0.0",
+  "name": "OpenCraft Eingabe (nur Test)",
+  "description": "Local test driver for opencraft_eingabe. Never deploy.",
+  "environment": "server",
+  "mixins": ["opencraft_eingabe_test.mixins.json"],
+  "depends": { "opencraft_eingabe": "1.0.0" }
+}
