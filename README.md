@@ -100,6 +100,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Nature's Compass](https://modrinth.com/project/natures-compass) | 26.3-2.5.1-fabric | Client + Server | neu | Allows you to locate biomes anywhere in the world. |
 | [No Resource Pack Warnings](https://modrinth.com/project/no-resource-pack-warnings) | 1.5.0 | Client | neu | Disable warnings for outdated resource/data packs |
 | [Nvidium](https://modrinth.com/project/nvidium) | 0.4.4-beta7-26.3 (beta) | Client |  | Fast nvidia only rendering engine for sodium |
+| [OpenCraft Biom-Namen](mods-src/biom-namen) | 1.0.0 | Client | neu | Eigener Mini-Mod nur mit Sprachdateien: Biomnamen für Terralith, Incendium, Nullscape (aus Sparkles von Stardust Labs) und Streams |
 | [OpenCraft Voxy Quiet](mods-src/voxy-quiet) | 1.0.0 | Client | neu | Eigener Mini-Mod: blendet Voxys Chat-Meldung `Failed to compile shader patch` aus, im Log bleibt sie |
 | [Particle Rain](https://modrinth.com/project/particle-rain) | v4.0.1+26.3-fabric | Client |  | Replaces weather with prettier particle effects |
 | [Peek](https://modrinth.com/project/peek) | fabric-1.6.0+26.3 (beta) | Client + Server |  | A Fabric mod that provides additional information about items and blocks |
@@ -287,6 +288,10 @@ voxy-server-side:ETxYoOtv
 - **Tasten und Einstellungen:** `pack/options.txt` überschreibt beim Update einmal bei allen die Spieleinstellungen samt Tasten (ohne Schleichen, Sprinten, Hotbar 1). Jede Änderung an der Datei überschreibt erneut; wird sie aus dem Pack entfernt, löscht der Updater sie bei den Spielern.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
+
+## Biom-Namen (2026-12-13)
+
+Die Biome der Server-Datapacks erschienen im Client als Schlüssel (`biome.terralith.birch_taiga`). `mods-src/biom-namen/` liefert die Namen (de_de, en_us). Terralith, Incendium und Nullscape stammen unverändert aus [Sparkles](https://modrinth.com/resourcepack/sparkles) 1.1.12, dem Resourcepack von Stardust Labs (BSD-3, Lizenz liegt im Jar), Tippfehler inklusive. Selbst ergänzt sind `biome.nullscape.infestation` (fehlt dort) und der Streams-Bach. Bringt ein Datapack neue Biome mit, die Dateien ergänzen, `build.sh` und `packwiz refresh` laufen lassen.
 
 ## Chat-Hinweise beim Beitreten (2026-12-13)
 

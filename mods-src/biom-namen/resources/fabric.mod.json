@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "opencraft_biom_namen",
+  "version": "1.0.0",
+  "name": "OpenCraft Biom-Namen",
+  "description": "Deutsche und englische Namen für die Biome der Server-Datapacks. Nur Sprachdateien, die meisten aus Sparkles (Stardust Labs).",
+  "authors": [
+    "Bighead",
+    "Stardust Labs"
+  ],
+  "environment": "client"
+}

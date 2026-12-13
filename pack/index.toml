@@ -906,6 +906,10 @@ hash = "a56f2d77bd25309bbdc032d95a4dadcc6be31238279a6120172198c5a9bdf2a0"
 metafile = true
 
 [[files]]
+file = "mods/opencraft-biom-namen-1.0.0.jar"
+hash = "420d1fe318c79636bca190179197ab9ffe410cac91b695f1aa0f1a039086495f"
+
+[[files]]
 file = "mods/opencraft-voxy-quiet-1.0.0.jar"
 hash = "9ce385a679594df3d75be1548f753cf9ce32616ca9f09e77cb537a3b77663e46"
 
