@@ -1,0 +1,13 @@
+name = "Server Waypoint"
+filename = "server_waypoint-4.1.0-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UyBaYBa7/versions/3jqEezfq/server_waypoint-4.1.0-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "7d76f1c0b75dfbea596a1d519ee1601c9472d23684e50994ed3f33ccfef62d745f382a18058c3ca5f968746a8dbe9a41bf19d3ed958b51c943579526aa284809"
+
+[update]
+[update.modrinth]
+mod-id = "UyBaYBa7"
+version = "3jqEezfq"

@@ -1,8 +1,9 @@
 # OpenCraft 2.0.0
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
+Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
 
-## Mods im Pack (149)
+## Mods im Pack (150)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -57,7 +58,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Easy Shulker Boxes](https://modrinth.com/project/easy-shulker-boxes) | 26.3.3 | Client + Server | neu | Supercharge shulker boxes with browsing, inserting and extracting contents directly from your inventory. |
 | [Elytra Trims](https://modrinth.com/project/elytra-trims) | 4.9.6 | Client + Server | neu | Customizable elytra mod with trims, banner patterns and more! |
 | [Enchantment Descriptions](https://modrinth.com/project/enchantment-descriptions) | 26.3.0.2 | Client |  | Provides a way to get enchantment descriptions from enchanted books. |
-| [Entity Culling](https://modrinth.com/project/entityculling) | 1.11.2 | Client |  | Using async path-tracing to hide Block-/Entities that are not visible |
+| [Entity Culling](https://modrinth.com/project/entityculling) | 1.12.3 | Client | aktualisiert | Using async path-tracing to hide Block-/Entities that are not visible |
 | [Entity Selection Outlines](https://modrinth.com/project/entity-outlines) | 1.1.0+26.3-fabric | Client |  | Adds an outline when targeting certain entities including item frames, cushions, paintings, leash knots, armour stands, and end crystals. Client side and configurable! |
 | [Eunomia](https://modrinth.com/project/eunomia) | fab-26.3-0.3.14 | Client + Server |  | A library mod that handles networking (including packages, serialization and comms) as well as providing means to build native-looking user interfaces more easily. |
 | [Euphoria Patches](https://modrinth.com/project/euphoria-patches) | 1.10.5-r5.9.3-fabric | Client |  | Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings. |
@@ -65,6 +66,7 @@ Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt au
 | [Extreme sound muffler](https://modrinth.com/project/extreme_sound_muffler) | 4.05-26.3 | Client |  | Extreme sound muffler is a client side mod that allows you to muffle sounds selectively. |
 | [Fabric API](https://modrinth.com/project/fabric-api) | 0.169.0+26.3 | Client + Server | aktualisiert | Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain. |
 | [Fabric Language Kotlin](https://modrinth.com/project/fabric-language-kotlin) | 1.14.1+kotlin.2.4.20 | Client + Server |  | This is a mod that enables usage of the Kotlin programming language for Fabric mods. |
+| [Fancy World Animations [FWA]](https://modrinth.com/project/fwa) | 1.3.15 | Client | neu | This mod adds animations to a bunch of interactable blocks like doors, trapdoors, levers, buttons, jukeboxes but also swinging lanterns and much more! It makes everything smooth |
 | [Fast Item Frames](https://modrinth.com/project/fast-item-frames) | 26.3.0 | Client + Server | neu | Supercharged item frames! Less lag, better performance, and now they can change color and vanish! |
 | [FerriteCore](https://modrinth.com/project/ferrite-core) | 9.0.0-fabric | Client + Server |  | Memory usage optimizations |
 | [Flashback](https://modrinth.com/project/flashback) | 0.43.6 | Client |  | Record your Minecraft gameplay, play it back and create stunning cinematic shots |
@@ -297,6 +299,9 @@ voxy-server-side:ETxYoOtv
 - **Dungeons and Taverns** liegt auf Server und Client, weil die Modelle für Karten und Schlüssel im Jar stecken.
 - **Axiom-Tasten:** nur als Vorgabe: Minecraft-Tasten in `config/modpack_defaults/options.txt` (Default Options), Axiom-eigene Tasten in `config/axiom/axiom.json` (`preserve = true`, wird nur angelegt, nie überschrieben). Überschreibt bei niemandem etwas.
 - **Tasten und Einstellungen:** `pack/options.txt` überschreibt beim Update einmal bei allen die Spieleinstellungen samt Tasten (ohne Schleichen, Sprinten, Hotbar 1). Jede Änderung an der Datei überschreibt erneut; wird sie aus dem Pack entfernt, löscht der Updater sie bei den Spielern.
+- **Fancy World Animations** (2026-12-14): ab 1.3.7 braucht es Entity Culling 1.12.1 oder neuer, sonst startet das Spiel
+  nicht; `fabric.mod.json` nennt das nicht. Beide zusammen aktualisieren. Läuft mit den Vorgaben der Mod, Einstellungen
+  über `/fwaConfig`. Nicht in OpenCraft Lite (Leistung).
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 
@@ -317,6 +322,44 @@ Drei Hinweise sind per Pack-Einstellung aus:
 packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat, auch wenn der Spieler sie selbst geändert hat. Mit `preserve = true` legt er sie nur an, wenn sie fehlt.
 
 **Axiom-Tipp bei vorhandener Installation abschalten:** Spiel schließen, in `config/axiom/axiom.json` `"showOpenConfigTip": true` auf `false` setzen. Oder die Datei löschen: Beim nächsten Start kommt die Pack-Fassung, eigene Axiom-Tasten und Fensteranordnung gehen dabei verloren.
+
+## OpenCraft Lite
+
+Leichtes Pack für schwache Rechner: ohne Shader, LOD-Fernsicht und die meisten Effekte. Gleicher Server, gleiche Welt; am
+Server ändert sich nichts. `pack-lite/` wird aus `pack/` erzeugt und nie von Hand geändert.
+
+```bash
+./lite-bauen.sh
+```
+
+Braucht `jq` und packwiz (`$PACKWIZ`, sonst aus dem PATH). **Nach jeder Änderung an `pack/` laufen lassen und `pack-lite/`
+mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `pack/pack.toml`.
+
+- **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
+  Sie aktualisiert sich wie das Hauptpack bei jedem Start.
+- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 28 Mods, 5 Resourcepacks, beide Shaderpacks und die
+  Configs dazu. Mit der Zugabe MoreCulling 123 statt 150 Mods.
+- **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
+  1.9.1 läuft nur bis Sodium 0.9.2, ab 1.9.2 nur ab Sodium 0.9.3: Passt das nach einem Sodium-Update nicht mehr, bricht
+  `lite-bauen.sh` ab.
+- **Bekannter Fehler, per Vorgabe umgangen (Bighead 2026-12-14):** MoreCulling rechnet bei Rahmen mit einer Position, die
+  Fast Item Frames nicht einträgt. Blöcke in Rahmen verlieren Seitenflächen
+  ([MoreCulling #424](https://github.com/FxMorin/MoreCulling/issues/424)); laut Jar-Code verschwinden je nach
+  Blickrichtung auch Karten in Rahmen (im Spiel nicht geprüft). Deshalb steht MoreCullings eigener Rahmen-Renderer
+  („Benutzerdefinierter Gegenstandsrahmen-Renderer“, `useCustomItemFrameRenderer`) in Lite auf aus, siehe Voreinstellungen.
+  Wer ihn im Spiel wieder einschaltet, bekommt den Fehler zurück. Offen bleibt in 1.9.1 falsches Culling an Schildern (#482,
+  behoben erst in 1.9.2, das Sodium 0.9.3 braucht).
+- **Subtle Effects bleibt**, obwohl es Effekte sind: Es registriert Partikel und Sounds, die der Server abgleicht; ohne
+  die Mod würde der Beitritt abgewiesen. Seine 84 Partikel schaltet `lite/sodium-extra-lite.json` ab (im Spiel wieder an
+  unter Videoeinstellungen → Sodium Extra → Partikel). Die Liste stammt aus Version 1.15.3; neue Partikel nachtragen.
+- **Voreinstellungen nur beim ersten Start** (Mod Config Manager, `pack-lite/config/modpack_defaults/`): Sichtweite 8,
+  Simulationsweite 5, Grafik wie „schnell“, weiche Beleuchtung an, Wolken aus, Partikel verringert, Entity-Schatten aus,
+  Biom-Übergang 2, Mipmaps 2, 60 FPS, VSync; dazu Sodium und Sodium Extra. Werte: `lite/options-lite.txt`. MoreCulling:
+  Rahmen-Renderer aus, sonst Vorgaben der Mod (`lite/dateien/config/modpack_defaults/config/moreculling.toml`; `version = 1`
+  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). Die Grafik
+  steht als „Benutzerdefiniert“ da, weil Minecraft „Schnell“ bei jedem Start neu anwenden und die Werte überschreiben würde.
+- **Tasten** wie im Hauptpack, aber nur beim ersten Start: Lite hat keine `options.txt`, die der Updater überschreibt.
+  Spätere Tastenänderungen in `pack/options.txt` erreichen nur neue Lite-Installationen.
 
 ## Prüfsummen
 

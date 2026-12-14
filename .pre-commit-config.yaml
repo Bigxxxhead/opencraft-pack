@@ -3,7 +3,7 @@
 # Run manually on all files: pre-commit run --all-files
 # Update hook versions: pre-commit autoupdate
 
-# pack/ unverändert lassen: packwiz führt Prüfsummen über jede Datei
+# pack/ und pack-lite/ unverändert lassen: packwiz führt Prüfsummen über jede Datei
 repos:
   # ============================================================
   # Secret detection - HARD BLOCK
@@ -30,10 +30,10 @@ repos:
         args: [--maxkb=500]
       # Trailing whitespace
       - id: trailing-whitespace
-        exclude: ^pack/
+        exclude: ^pack(-lite)?/
       # End-of-file newline
       - id: end-of-file-fixer
-        exclude: ^pack/
+        exclude: ^pack(-lite)?/
       # YAML validity
       - id: check-yaml
         # Allow multi-document YAML (Kubernetes, sops sometimes)

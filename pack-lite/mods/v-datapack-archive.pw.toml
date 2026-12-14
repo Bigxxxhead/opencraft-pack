@@ -1,0 +1,13 @@
+name = "Datapack Archive"
+filename = "Craftable Light Blocks.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3KfvYcYT/versions/Oq2aa0eM/v-datapack-archive-1.0.0.jar"
+hash-format = "sha512"
+hash = "01242dc6ef07874a266fc2e1f4936b2f936931ee0976335c5700024ca0293f2ea5478815633d75658e7ee745be45ba6bfc0c5432dc4bf4a07c824c78bec23cd2"
+
+[update]
+[update.modrinth]
+mod-id = "3KfvYcYT"
+version = "Oq2aa0eM"

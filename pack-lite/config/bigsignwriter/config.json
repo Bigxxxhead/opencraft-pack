@@ -1,0 +1,19 @@
+{
+  "configVersionDontTouch": 3,
+  "buttonsX": 0,
+  "buttonsY": 120,
+  "buttonsWidth": 200,
+  "buttonsAlignmentX": 0.5,
+  "buttonsAlignmentY": 0.25,
+  "fontSelectorCoversDoneButton": true,
+  "fontSelectorOpensScrolledUp": true,
+  "displayFontHeights": true,
+  "showConfigButton": true,
+  "showSymbolsButton": true,
+  "showSymbolSaveButton": true,
+  "largeSymbolPreviews": true,
+  "symbolColoringMode": "WHILE_HOLDING_SHIFT",
+  "rememberOpenSymbolGroup": true,
+  "nonUSCharactersInSymbols": true,
+  "hiddenFonts": []
+}

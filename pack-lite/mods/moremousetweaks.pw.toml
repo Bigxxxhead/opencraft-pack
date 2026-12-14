@@ -1,0 +1,13 @@
+name = "More Mouse Tweaks"
+filename = "moremousetweaks-fabric-2.104.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/S8drsznD/versions/tZxue3S6/moremousetweaks-fabric-2.104.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "cf8bc24609254927c06fde21ec82a9dc72a2f01a194969f08c68e5e2cc2d1d177a59a5fc9316955eb9ed029a08c0c481e0958dcd03cc2889b37366567e9f4883"
+
+[update]
+[update.modrinth]
+mod-id = "S8drsznD"
+version = "tZxue3S6"

@@ -1,0 +1,25 @@
+# Lite-Werte, die vom Hauptpack abweichen (Schlüssel wie in options.txt). Sie gelten nur beim ersten Start:
+# lite-bauen.sh schreibt sie nach pack-lite/config/modpack_defaults/options.txt. Tasten kommen aus dem Hauptpack.
+# graphicsPreset muss "custom" bleiben: Bei "fast" oder "fancy" setzt Minecraft die Werte bei jedem Start neu.
+graphicsPreset:"custom"
+# wie Grafik „schnell“ in Minecraft 26.3
+prioritizeChunkUpdates:0
+entityDistanceScaling:0.75
+menuBackgroundBlurriness:2
+cloudRange:32
+cutoutLeaves:false
+improvedTransparency:false
+weatherRadius:5
+maxAnisotropyBit:1
+textureFiltering:0
+# Plan §5
+renderDistance:8
+simulationDistance:5
+ao:true
+renderClouds:"false"
+particles:1
+entityShadows:false
+biomeBlendRadius:2
+mipmapLevels:2
+maxFps:60
+enableVsync:true

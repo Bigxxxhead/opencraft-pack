@@ -1,0 +1,13 @@
+name = "Resourcepack Archive"
+filename = "No Player Helmets v6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xhhazmc7/versions/ZnAOeDBd/No%20Player%20Helmets%20v6.zip"
+hash-format = "sha512"
+hash = "bc0cec52953618aa4163330687615b0dba04949547c9832dbee5f540d641a7c6e0e054d5237ff788a8f3c947881e1294dc5a3e7e0d3f5698591adfd8446ac058"
+
+[update]
+[update.modrinth]
+mod-id = "Xhhazmc7"
+version = "ZnAOeDBd"

@@ -1,0 +1,13 @@
+name = "Better Happy Ghast Movement"
+filename = "BetterHappyGhastMovement-fabric-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mvqjNtw8/versions/exPHvwX2/BetterHappyGhastMovement-fabric-1.0.0.jar"
+hash-format = "sha512"
+hash = "7888a337e4642a673b035803120fba8127d96797dc155d222b325dd8849f75bf5c32679967debee9c49c02c0ff53d57ad879e528594bba0c1226e6b97e5364e5"
+
+[update]
+[update.modrinth]
+mod-id = "mvqjNtw8"
+version = "exPHvwX2"

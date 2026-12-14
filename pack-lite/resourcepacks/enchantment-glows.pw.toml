@@ -1,0 +1,13 @@
+name = "Enchantment Glows"
+filename = "Enchantment Glows v1.13.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/m3tqASqD/versions/zMdZZLjR/Enchantment%20Glows%20v1.13.zip"
+hash-format = "sha512"
+hash = "947f1d78360a7d53895e80944afbb868605f59bfd8576764871a8858ec57be17ef6d5e83098ddb79332599a74fb9f088ceef032b05dfda0c5af9748385600e8f"
+
+[update]
+[update.modrinth]
+mod-id = "m3tqASqD"
+version = "zMdZZLjR"
