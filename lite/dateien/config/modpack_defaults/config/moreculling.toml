@@ -1,0 +1,4 @@
+# MoreCullings Rahmen-Ausblendung ist aus: Sie verträgt sich nicht mit Fast Item Frames.
+# "version" muss bleiben, sonst rechnet MoreCulling die Reichweiten-Werte beim Start um.
+version = 1
+useCustomItemFrameRenderer = false

@@ -1,0 +1,13 @@
+name = "Chat Calc"
+filename = "chatcalc-4.2.5.jar.disabled"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/o2oFdqXS/versions/AvbjebWi/chatcalc-4.2.5.jar"
+hash-format = "sha512"
+hash = "72f393bb784d719a7f98e8f18c17f95fd4f9570695ab7e96082f3419a72c6174a2ba85ed66b061abbdefd5f4b8e0f34e3e74ff9a60cb5d9e3409e58cdb397ca1"
+
+[update]
+[update.modrinth]
+mod-id = "o2oFdqXS"
+version = "AvbjebWi"

@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-26.3.0-8.92.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/Cotdrdd2/collective-26.3.0-8.92.jar"
+hash-format = "sha512"
+hash = "918080868bbfcd1792b759c02b1f97daa0d428de9d12eda46af5f7843b5acb204854889a7c56507af497d79caec1efa9db197e78b082c85db3cfdaaf482ccca3"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "Cotdrdd2"

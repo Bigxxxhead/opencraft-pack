@@ -1,0 +1,13 @@
+name = "Resourcepack Archive"
+filename = "Minimal Armor v2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xhhazmc7/versions/52ykNpGO/Minimal%20Armor%20v2.zip"
+hash-format = "sha512"
+hash = "89a20b0d837e23a7e2fbbcba6f019d5f770882c94212aef0fecea376d75ce6699a412114d5821d385b9e013aa766f8ea9bbeae0b20079d25892655434f668124"
+
+[update]
+[update.modrinth]
+mod-id = "Xhhazmc7"
+version = "52ykNpGO"

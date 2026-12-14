@@ -1,0 +1,13 @@
+name = "Talking Heads"
+filename = "talking-heads-1.1.4+26.3+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Os35nfkh/versions/G8vIUTxk/talking-heads-1.1.4%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "fe8ecd2decb2e6b5187efa1c8e62e7715355cba2f2a46130c080ae7f036efdab99f660b9b4eb122db7ef6338344de2377abdd325e3452f583173d4058eb16270"
+
+[update]
+[update.modrinth]
+mod-id = "Os35nfkh"
+version = "G8vIUTxk"

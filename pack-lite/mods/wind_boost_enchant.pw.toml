@@ -1,0 +1,13 @@
+name = "Wind Boost Enchantment"
+filename = "wind_boost_enchant-v2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/geljgW9V/versions/BWoYgaCo/wind_boost_enchant-v2.3.jar"
+hash-format = "sha512"
+hash = "a8121a95ea9d72093d4fe9dba3345be2324f276f541472ef3725920041c5562ecc7483351540dcede2328606af9231f34c3230c0a0fdf65ec5b6f4df263c5e13"
+
+[update]
+[update.modrinth]
+mod-id = "geljgW9V"
+version = "BWoYgaCo"

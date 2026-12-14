@@ -1,0 +1,13 @@
+name = "SmoothTextureFix"
+filename = "smoothtexturefix-1.0.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ktA2SFDe/versions/Fc5xQ6BL/smoothtexturefix-1.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "5a752a057c4d1cb02468b43e8eefaacdfe43b5e6ebc667a6deb5f9edc70b42620a7625c06a27994f01654d923a1171365377a774d38418538fe0e12012a4fef0"
+
+[update]
+[update.modrinth]
+mod-id = "ktA2SFDe"
+version = "Fc5xQ6BL"

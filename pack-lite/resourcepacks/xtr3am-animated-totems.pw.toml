@@ -1,0 +1,13 @@
+name = "Xtr3am Animated Totems"
+filename = "01 - Xtr3am Totem Cycle.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Huitk9nA/versions/DXiqKeAr/01%20-%20Xtr3am%20Totem%20Cycle.zip"
+hash-format = "sha512"
+hash = "3519b2d4533f3791a47171f47bd9cec1e64e6ea5da676405848fa745a3b66152d4fbccecceedf3e07af8a134feeef96a934fb2f10e6dc575b6f85886b49c4ff3"
+
+[update]
+[update.modrinth]
+mod-id = "Huitk9nA"
+version = "DXiqKeAr"

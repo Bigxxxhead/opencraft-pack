@@ -1,6 +1,7 @@
 # OpenCraft 2.0.0
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
+Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
 
 ## Mods im Pack (150)
 
@@ -300,7 +301,7 @@ voxy-server-side:ETxYoOtv
 - **Tasten und Einstellungen:** `pack/options.txt` überschreibt beim Update einmal bei allen die Spieleinstellungen samt Tasten (ohne Schleichen, Sprinten, Hotbar 1). Jede Änderung an der Datei überschreibt erneut; wird sie aus dem Pack entfernt, löscht der Updater sie bei den Spielern.
 - **Fancy World Animations** (2026-12-14): ab 1.3.7 braucht es Entity Culling 1.12.1 oder neuer, sonst startet das Spiel
   nicht; `fabric.mod.json` nennt das nicht. Beide zusammen aktualisieren. Läuft mit den Vorgaben der Mod, Einstellungen
-  über `/fwaConfig`.
+  über `/fwaConfig`. Nicht in OpenCraft Lite (Leistung).
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 
@@ -321,6 +322,44 @@ Drei Hinweise sind per Pack-Einstellung aus:
 packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat, auch wenn der Spieler sie selbst geändert hat. Mit `preserve = true` legt er sie nur an, wenn sie fehlt.
 
 **Axiom-Tipp bei vorhandener Installation abschalten:** Spiel schließen, in `config/axiom/axiom.json` `"showOpenConfigTip": true` auf `false` setzen. Oder die Datei löschen: Beim nächsten Start kommt die Pack-Fassung, eigene Axiom-Tasten und Fensteranordnung gehen dabei verloren.
+
+## OpenCraft Lite
+
+Leichtes Pack für schwache Rechner: ohne Shader, LOD-Fernsicht und die meisten Effekte. Gleicher Server, gleiche Welt; am
+Server ändert sich nichts. `pack-lite/` wird aus `pack/` erzeugt und nie von Hand geändert.
+
+```bash
+./lite-bauen.sh
+```
+
+Braucht `jq` und packwiz (`$PACKWIZ`, sonst aus dem PATH). **Nach jeder Änderung an `pack/` laufen lassen und `pack-lite/`
+mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `pack/pack.toml`.
+
+- **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
+  Sie aktualisiert sich wie das Hauptpack bei jedem Start.
+- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 28 Mods, 5 Resourcepacks, beide Shaderpacks und die
+  Configs dazu. Mit der Zugabe MoreCulling 123 statt 150 Mods.
+- **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
+  1.9.1 läuft nur bis Sodium 0.9.2, ab 1.9.2 nur ab Sodium 0.9.3: Passt das nach einem Sodium-Update nicht mehr, bricht
+  `lite-bauen.sh` ab.
+- **Bekannter Fehler, per Vorgabe umgangen (Bighead 2026-12-14):** MoreCulling rechnet bei Rahmen mit einer Position, die
+  Fast Item Frames nicht einträgt. Blöcke in Rahmen verlieren Seitenflächen
+  ([MoreCulling #424](https://github.com/FxMorin/MoreCulling/issues/424)); laut Jar-Code verschwinden je nach
+  Blickrichtung auch Karten in Rahmen (im Spiel nicht geprüft). Deshalb steht MoreCullings eigener Rahmen-Renderer
+  („Benutzerdefinierter Gegenstandsrahmen-Renderer“, `useCustomItemFrameRenderer`) in Lite auf aus, siehe Voreinstellungen.
+  Wer ihn im Spiel wieder einschaltet, bekommt den Fehler zurück. Offen bleibt in 1.9.1 falsches Culling an Schildern (#482,
+  behoben erst in 1.9.2, das Sodium 0.9.3 braucht).
+- **Subtle Effects bleibt**, obwohl es Effekte sind: Es registriert Partikel und Sounds, die der Server abgleicht; ohne
+  die Mod würde der Beitritt abgewiesen. Seine 84 Partikel schaltet `lite/sodium-extra-lite.json` ab (im Spiel wieder an
+  unter Videoeinstellungen → Sodium Extra → Partikel). Die Liste stammt aus Version 1.15.3; neue Partikel nachtragen.
+- **Voreinstellungen nur beim ersten Start** (Mod Config Manager, `pack-lite/config/modpack_defaults/`): Sichtweite 8,
+  Simulationsweite 5, Grafik wie „schnell“, weiche Beleuchtung an, Wolken aus, Partikel verringert, Entity-Schatten aus,
+  Biom-Übergang 2, Mipmaps 2, 60 FPS, VSync; dazu Sodium und Sodium Extra. Werte: `lite/options-lite.txt`. MoreCulling:
+  Rahmen-Renderer aus, sonst Vorgaben der Mod (`lite/dateien/config/modpack_defaults/config/moreculling.toml`; `version = 1`
+  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). Die Grafik
+  steht als „Benutzerdefiniert“ da, weil Minecraft „Schnell“ bei jedem Start neu anwenden und die Werte überschreiben würde.
+- **Tasten** wie im Hauptpack, aber nur beim ersten Start: Lite hat keine `options.txt`, die der Updater überschreibt.
+  Spätere Tastenänderungen in `pack/options.txt` erreichen nur neue Lite-Installationen.
 
 ## Prüfsummen
 

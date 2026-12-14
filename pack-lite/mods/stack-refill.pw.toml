@@ -1,0 +1,13 @@
+name = "Stack Refill"
+filename = "stackrefill-26.3.0-6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mQWkB9ON/versions/2ApxamAM/stackrefill-26.3.0-6.2.jar"
+hash-format = "sha512"
+hash = "4a59484e1c9e396dde3adbc2fd30c14201298e2331dfac6cc12dce9383ae723be67c69cf1ed380064815c42c26b2a2f407481549e986eb8503eaceb0c8d5957e"
+
+[update]
+[update.modrinth]
+mod-id = "mQWkB9ON"
+version = "2ApxamAM"

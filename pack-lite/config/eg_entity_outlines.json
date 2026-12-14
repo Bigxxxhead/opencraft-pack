@@ -1,0 +1,23 @@
+{
+  "mod_enabled": false,
+  "always_use_high_contrast": false,
+  "outline_everything": false,
+  "invert_whitelist": false,
+  "entity_whitelist": {
+    "types": [
+      "minecraft:end_crystal",
+      "minecraft:cushion",
+      "minecraft:breeze_wind_charge",
+      "minecraft:painting",
+      "minecraft:fireball",
+      "minecraft:armor_stand",
+      "minecraft:interaction",
+      "minecraft:wind_charge",
+      "minecraft:item_frame",
+      "minecraft:glow_item_frame",
+      "minecraft:leash_knot",
+      "minecraft:falling_block"
+    ],
+    "unknown_types_during_last_session": []
+  }
+}

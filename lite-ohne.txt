@@ -1,0 +1,78 @@
+# Was „OpenCraft Lite“ gegenüber pack/ weglässt. lite-bauen.sh liest diese Liste.
+# Eine Zeile je Eintrag: Pfad relativ zu pack/, zwei Leerzeichen, # Grund. Ordner enden auf /.
+# Ein Pfad, den es in pack/ nicht mehr gibt, bricht den Bau ab (dann Zeile anpassen).
+#
+# Bewusst NICHT in dieser Liste: Subtle Effects (und fzzy-config, das es braucht). Es registriert Partikel und
+# Sounds, die der Server an den Client abgleicht; ein Client ohne die Mod wird beim Beitritt abgewiesen.
+# Seine Partikel schaltet lite/sodium-extra-lite.json ab.
+
+# --- Shader
+mods/iris.pw.toml  # Shader-Lader
+mods/irissearch.pw.toml  # Suche in den Iris-Menüs, ohne Iris sinnlos
+mods/euphoria-patches.pw.toml  # Aufsatz für die Complementary-Shader
+shaderpacks/complementary-reimagined.pw.toml  # Shaderpack
+shaderpacks/complementary-unbound.pw.toml  # Shaderpack
+shaderpacks/CompReimagined_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
+shaderpacks/CompUnbound_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
+config/iris.properties  # Config von Iris
+config/iris-excluded.json  # Config von Iris
+config/irisSearchSettings.toml  # Config von Iris & Oculus Search
+config/euphoria_patcher/  # Config von Euphoria Patches
+
+# --- Fernsicht und LOD
+mods/voxy.pw.toml  # LOD-Fernsicht, der teuerste Teil nach den Shadern
+mods/opencraft-voxy-quiet-1.0.0.jar  # eigener Mini-Mod nur für Voxy
+mods/bobby.pw.toml  # hält Chunks jenseits der Server-Sichtweite im Speicher
+mods/nvidium.pw.toml  # nur NVIDIA, Beta, braucht große Sichtweiten
+mods/voxy-server-side.pw.toml  # schickt LOD-Daten an Voxy; registriert nichts, der Beitritt braucht sie nicht (statisch geprüft)
+config/voxy-config.json  # Config von Voxy
+config/modpack_defaults/config/voxy-config.json  # Erststart-Werte von Voxy
+config/nvidium-config.json  # Config von Nvidium
+config/modpack_defaults/config/nvidium-config.json  # Erststart-Werte von Nvidium
+config/bobby.conf  # Config von Bobby
+
+# --- Öffnen-Animationen (im Hauptpack, in Lite nicht)
+mods/fwa.pw.toml  # Leistung, Bighead 16:33
+
+# --- Tier-Animationen
+resourcepacks/fresh-animations.pw.toml  # bewegte Tiermodelle
+resourcepacks/fresh-animations-extensions.pw.toml  # Erweiterung dazu
+mods/entity-model-features.pw.toml  # nur für die Fresh-Animations-Modelle nötig
+mods/entitytexturefeatures.pw.toml  # nur von EMF gebraucht; kein verbleibendes Pack nutzt seine Funktionen
+config/entity_model_features.json  # Config von EMF
+config/entity_texture_features.json  # Config von ETF
+config/etf_warnings.json  # Config von ETF
+
+# --- Partikel, Licht, Ambiente
+mods/visuality.pw.toml  # zusätzliche Partikel
+mods/particle-rain.pw.toml  # Regen und Schnee als Partikel
+mods/cave-dust-rethinking.pw.toml  # Staubpartikel in Höhlen
+mods/better-smoke.pw.toml  # aufwendiger Lagerfeuerrauch
+mods/make_bubbles_pop.pw.toml  # Blaseneffekte
+mods/presence-footsteps.pw.toml  # aufwendige Schrittgeräusche
+mods/lambdynamiclights.pw.toml  # dynamisches Licht kostet Chunk-Neubauten
+mods/polytone.pw.toml  # Farben und Lichteffekte für Resourcepacks; kein verbleibendes Pack braucht es
+mods/opencraft-polytone-fix-1.0.0.jar  # eigener Mini-Mod nur für Polytone
+resourcepacks/sunbathing-godrays.pw.toml  # Lichtstrahlen, braucht Polytone
+resourcepacks/simple-grass-flowers.pw.toml  # zusätzliche Geometrie auf jedem Grasblock
+config/particlerain/  # Config von Particle Rain
+config/bettersmoke.json  # Config von Better Smoke
+config/make_bubbles_pop.json  # Config von Make Bubbles Pop
+config/lambdynlights.toml  # Config von LambDynamicLights
+
+# --- Kino und Extras
+mods/flashback.pw.toml  # Spielaufnahme und Wiedergabe
+mods/ji-afk-cinematic.pw.toml  # Kamerafahrten beim AFK-Sein
+resourcepacks/ji-afk-cinematic-local/  # Töne und Musik-Einstellung zu Ji AFK Cinematic
+mods/reimagined-intro.pw.toml  # Startsequenz
+mods/last-world-panorama.pw.toml  # Menü-Panorama
+mods/cinematic-zoom-fabric.pw.toml  # Zoom mit Filmbalken; Zoomify bleibt
+mods/viafabricplus.pw.toml  # Beitritt zu fremden Server-Versionen, viel Code für nichts auf OpenCraft
+mods/e4mc.pw.toml  # LAN-Welt ins Internet öffnen
+mods/c2me-fabric.pw.toml  # am Client nur für Einzelspieler; registriert nichts, Alpha
+config/flashback/  # Config von Flashback
+config/ji-afk-cinematic.json  # Config von Ji AFK Cinematic
+config/cinematiczoom.json  # Config von Cinematic Zoom
+config/viafabricplus/  # Config von ViaFabricPlus
+config/e4mc/  # Config von e4mc
+config/c2me.toml  # Config von C2ME
