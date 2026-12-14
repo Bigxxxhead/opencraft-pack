@@ -692,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "4a2061e66de340e42c321452326670ff7164b34d76656ffe686ef14c026ccf15"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true
 
 [[files]]
@@ -753,6 +753,11 @@ metafile = true
 [[files]]
 file = "mods/freecam.pw.toml"
 hash = "c06f7a10340c07828d47e0a3b78e0b839723da4e9e6030e99ea166222007db32"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "099cb8d3b7dd23c783ac8a196cbc3e8d201115ac5956e079b3d3c897eea27d9a"
 metafile = true
 
 [[files]]
