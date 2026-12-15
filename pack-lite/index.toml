@@ -46,6 +46,10 @@ file = "config/boatiview/client.toml"
 hash = "319ab349738524938d689e29c1d6ad4634a2dce2b1e876d35944b724de172d2c"
 
 [[files]]
+file = "config/bobby.conf"
+hash = "7b8ca233ee25d95db7ea4601b786d656f3f7569ddf129836ce7f8dbbe5eb8926"
+
+[[files]]
 file = "config/bundles_beyond.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
@@ -247,7 +251,7 @@ hash = "a254b8f531a8cef6ade6f1b860e80ee4cfbf5fb5905d0963c24b121c4f6518a2"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "1448825518083710d976ea6b80ed0177a65f6184b1209d09da0343b35ba8ad3f"
+hash = "31ed3e19bc9b91c1062ae99d202ca2a6d0ee1c8e551d96ca71c3804ec60f702a"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -417,6 +421,11 @@ metafile = true
 [[files]]
 file = "mods/boat-item-view.pw.toml"
 hash = "fe1a70074b24fe087e801bc2405d8e30eff06840c2073d88538b72f9ea7bbde0"
+metafile = true
+
+[[files]]
+file = "mods/bobby.pw.toml"
+hash = "d4ef78dbef6542e53177f58942e7ae8cdeb84201db0e0b08a9fa012a1de8e8cb"
 metafile = true
 
 [[files]]

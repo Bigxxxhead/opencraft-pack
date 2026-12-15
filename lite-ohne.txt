@@ -22,14 +22,12 @@ config/euphoria_patcher/  # Config von Euphoria Patches
 # --- Fernsicht und LOD
 mods/voxy.pw.toml  # LOD-Fernsicht, der teuerste Teil nach den Shadern
 mods/opencraft-voxy-quiet-1.0.0.jar  # eigener Mini-Mod nur für Voxy
-mods/bobby.pw.toml  # hält Chunks jenseits der Server-Sichtweite im Speicher
 mods/nvidium.pw.toml  # nur NVIDIA, Beta, braucht große Sichtweiten
 mods/voxy-server-side.pw.toml  # schickt LOD-Daten an Voxy; registriert nichts, der Beitritt braucht sie nicht (statisch geprüft)
 config/voxy-config.json  # Config von Voxy
 config/modpack_defaults/config/voxy-config.json  # Erststart-Werte von Voxy
 config/nvidium-config.json  # Config von Nvidium
 config/modpack_defaults/config/nvidium-config.json  # Erststart-Werte von Nvidium
-config/bobby.conf  # Config von Bobby
 
 # --- Öffnen-Animationen (im Hauptpack, in Lite nicht)
 mods/fwa.pw.toml  # Leistung, Bighead 16:33

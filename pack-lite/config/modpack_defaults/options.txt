@@ -32,7 +32,7 @@ particles:1
 reducedDebugInfo:false
 renderClouds:"false"
 cloudRange:32
-renderDistance:8
+renderDistance:16
 simulationDistance:5
 screenEffectScale:1.0
 vignette:true
