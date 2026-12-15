@@ -3,10 +3,11 @@
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
 
-## Mods im Pack (150)
+## Mods im Pack (154)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
+| [3D Maps](https://modrinth.com/project/3d-maps) | 0.8.2 | Client + Server | neu | Makes Minecrafts maps three-dimensional and customizable inside item frames. |
 | [3D Skin Layers](https://modrinth.com/project/3dskinlayers) | 1.11.3 | Client |  | Render the player skin layer in 3d! |
 | [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) | 3.3.11-fabric-26.3 | Client |  | EMF is an, OptiFine format, Custom Entity Model replacement mod available for Fabric and Forge. |
 | [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) | 7.2.5-fabric-26.3 | Client |  | Emissive, Random & Custom texture support for entities in resourcepacks just like Optifine but for Fabric |
@@ -102,6 +103,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Nature's Compass](https://modrinth.com/project/natures-compass) | 26.3-2.5.1-fabric | Client + Server | neu | Allows you to locate biomes anywhere in the world. |
 | [No Resource Pack Warnings](https://modrinth.com/project/no-resource-pack-warnings) | 1.5.0 | Client | neu | Disable warnings for outdated resource/data packs |
 | [Nvidium](https://modrinth.com/project/nvidium) | 0.4.4-beta7-26.3 (beta) | Client |  | Fast nvidia only rendering engine for sodium |
+| [Olafs Relatively Placed Blocks](https://modrinth.com/project/olafs-relatively-placed-blocks) | 2.0.2 | Client + Server | neu | The ability to place blocks that take up less than one block in the same block space, I.E. Flowers, Chains, Panes, Fences, Bamboo, Pots, Lanterns, ETC |
 | [OpenCraft Biom-Namen](mods-src/biom-namen) | 1.0.0 | Client | neu | Eigener Mini-Mod nur mit Sprachdateien: Biomnamen für Terralith, Incendium, Nullscape (aus Sparkles von Stardust Labs) und Streams |
 | [OpenCraft Polytone Fix](mods-src/polytone-fix) | 1.0.0 | Client | neu | Eigener Mini-Mod: Polytone räumt beim Trennen vom Server im Render-Thread auf statt im Netzwerk-Thread (sonst jedes Mal `Rendersystem called from wrong thread`, Aufräumen bricht ab) |
 | [OpenCraft Voxy Quiet](mods-src/voxy-quiet) | 1.0.0 | Client | neu | Eigener Mini-Mod: blendet Voxys Chat-Meldung `Failed to compile shader patch` aus, im Log bleibt sie |
@@ -112,6 +114,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Polytone](https://modrinth.com/project/polytone) | 26.3-6.9.1 (beta) | Client | neu | Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs |
 | [Presence Footsteps](https://modrinth.com/project/presence-footsteps) | 1.14.0+26.3 | Client |  | ..An Overly complicated Sound Mod... |
 | [Prickle](https://modrinth.com/project/prickle) | 26.3.0.2 | Client |  | Prickle is a JSON based configuration file format brought to Minecraft. |
+| [Punchy! Moves](https://modrinth.com/project/punchymoves) | 1.1 (beta) | Client | neu | A mod that adds various third person animations and dynamic third person camera. Brother mod of Punchy! |
 | [Puzzles Lib](https://modrinth.com/project/puzzles-lib) | 26.3.16 | Client + Server | neu | Why is it called Puzzles? That's the puzzle. |
 | [quick pack](https://modrinth.com/project/quick-pack) | fabric-1.5.1+26.3 | Client + Server |  | Optimize datapack / resourcepack zip file loading times |
 | [Reach Behind](https://modrinth.com/project/reach-behind) | 26.3.0 | Client + Server | neu | Click through decorations and interact with the blocks behind them. |
@@ -119,6 +122,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Reimagined Intro v4](https://modrinth.com/project/reimagined-intro) | 4.0.0-fabric-26.3 | Client | neu | Reimagine your Minecraft startup with a sleek new cinematic sequence! |
 | [Remove Reloading Screen](https://modrinth.com/project/rrls) | 5.2.8+mc26.3 (alpha) | Client |  | Makes resource packs load in the background, allowing you to do other things while waiting! |
 | [Respackopts](https://modrinth.com/project/respackopts) | 26.3.0 | Client + Server |  | Config menus for resource packs |
+| [Rustling Leaves](https://modrinth.com/project/rustling-leaves) | 2.9.3+26.3-fabric | Client | neu | Physically simulated leaves: falling leaves, leaf piles you can wade through and rake, gusts and whirlwinds. Client-side, works on any server. |
 | [ScalableLux](https://modrinth.com/project/scalablelux) | 0.3.0-alpha.0.7+26.3 (alpha) | Client + Server | neu | A Fabric mod based on Starlight that improves the performance of light updates in Minecraft. |
 | [Scribble](https://modrinth.com/project/scribble) | 2.1.0-beta1+mc26.3 (beta) | Client |  | Expertly edit your books with rich formatting options, page utilities and more! |
 | [Searchables](https://modrinth.com/project/searchables) | 1.0.2 | Client |  | Searchables is a library mod that adds helper methods that allow for searching and filtering elements based on components, as well as offering built in auto-complete functionality. |
@@ -158,14 +162,16 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) | 3.9.7+26.3-fabric | Client + Server |  | A builder-based configuration library for Minecraft! |
 | [Zoomify (Zoom)](https://modrinth.com/project/zoomify) | 2.16.3+26.3 | Client |  | A zoom mod with infinite customizability. |
 
-## Resourcepacks (14)
+## Resourcepacks (16)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
 | [(Bee's) Fancy Crops](https://modrinth.com/project/fancy-crops) | 1.4 | Client | neu | My take on prettier farming, compatible with mods |
+| [Beautiful Enchanted Books](https://modrinth.com/project/beautiful-enchanted-books) | 9.0.0 | Client | neu | This resource pack aims to improve the appearance of enchanted books, now each one will be different! |
 | [Connected Paths](https://modrinth.com/project/connected-paths) | 3.1.1+mc26.2-26.3 | Client | neu | Connect path-like blocks with Continuity mod |
 | [Enchant Icons](https://modrinth.com/project/enchant-icons-countxd) | 1.3 | Client | neu | makes enchantment names have icons and colors for enchanted books and items and colored enchanting |
 | [Enchantment Glows](https://modrinth.com/project/enchantment-glows) | 1.13 | Client | neu | Adds a glowing visual effect to enchanted tools |
+| [Fluid & Foolish](https://modrinth.com/project/fluid-foolish) | 1.0.1 | Client | neu | Powered by Punchy! Moves, Fluid & Foolish brings Silly Moves back and overhauls every action! Move fluidly, act foolish! :D |
 | [Fresh Animations](https://modrinth.com/project/fresh-animations) | 1.11.2 | Client | neu | Make your game like the trailers! Dynamic animated entities to freshen your Minecraft experience. |
 | [Fresh Animations: Extensions](https://modrinth.com/project/fresh-animations-extensions) | 1.10.2 | Client | neu | A combination of offical extension packs for Fresh Animations |
 | [qrafty's Capitalized Font](https://modrinth.com/project/qraftys-capitalized-font) | 4.1 | Client | neu | This pack replaces lowercase letters with a smaller version of the capitalized letters, as seen on some servers. 🫐 |
@@ -302,6 +308,24 @@ voxy-server-side:ETxYoOtv
 - **Fancy World Animations** (2026-12-14): ab 1.3.7 braucht es Entity Culling 1.12.1 oder neuer, sonst startet das Spiel
   nicht; `fabric.mod.json` nennt das nicht. Beide zusammen aktualisieren. Läuft mit den Vorgaben der Mod, Einstellungen
   über `/fwaConfig`. Nicht in OpenCraft Lite (Leistung).
+- **Mod-Wünsche (2026-12-15, Bighead):**
+  - **Olafs Relatively Placed Blocks** (Mod-ID `relativeblocks`) lässt kleine Blöcke (Töpfe, Kerzen, Laternen, Zäune …) und
+    zwei verschiedene Stufen ein Feld teilen. Eigener Block `relativeblocks:block_cluster`, deshalb im Hauptpack, in Lite
+    und am Server (infra-vps `MODRINTH_PROJECTS`); im Pack `side = "client"` wie Diorama. Die senkrechten Stufen
+    („Orthostats“, 101 Blöcke, Items und Rezepte) sind aus: `config/relativeblocks.json` mit `"no_orthostats": ["*:*"]`,
+    dieselbe Datei wie am Server. Sie wirkt erst beim nächsten Spielstart und muss auf beiden Seiten gleich sein, sonst
+    passen die Registries nicht. Wird die Mod entfernt, werden geteilte Felder beim Laden zu Luft, ihr Inhalt ist weg.
+  - **3D Maps** (Mod-ID `maps3d`) zeichnet Karten in Rahmen dreidimensional. Server und beide Packs: Die Mod hängt an
+    jeden Rahmen mit Karte drei Entity-Daten, ein Client ohne die Mod wird beim ersten solchen Rahmen getrennt. In Lite
+    zeichnet sie per Vorgabe flach (`maps3d-client.properties`, `renderingEnabled=false`); einschalten im Spiel unter
+    Optionen → 3D Maps.
+  - **Punchy! Moves** (Beta) mit dem Pflicht-Resourcepack **Fluid & Foolish**: Animationen in der dritten Person. Punchy
+    nennt FA Player Extension als Konflikt, das deshalb nicht im Pack ist. Lizenz ARR.
+  - **Beautiful Enchanted Books** (Resourcepack): eigenes Bild je Verzauberung über das Vanilla-Itemmodell, braucht kein
+    CIT. In der Auswahl direkt über Enchant Icons, Enchantment Glows bleibt darüber (keine gemeinsamen Dateien).
+  - **Rustling Leaves**: Blätter fallen und lassen sich durchwaten, nur Client. Läuft mit Fabric API und Forge Config API
+    Port, die schon im Pack sind.
+  - Punchy, Fluid & Foolish, Beautiful Enchanted Books und Rustling Leaves nicht in OpenCraft Lite (Optik, Leistung).
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 
@@ -337,8 +361,10 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 
 - **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
   Sie aktualisiert sich wie das Hauptpack bei jedem Start.
-- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 28 Mods, 5 Resourcepacks, beide Shaderpacks und die
-  Configs dazu. Mit der Zugabe MoreCulling 123 statt 150 Mods.
+- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 30 Mods, 7 Resourcepacks, beide Shaderpacks und die
+  Configs dazu. Mit der Zugabe MoreCulling 125 statt 154 Mods.
+- **Muss bleiben**, weil der Server sie verlangt: Olafs Relatively Placed Blocks samt `config/relativeblocks.json` und
+  3D Maps (siehe Abweichungen). 3D Maps zeichnet in Lite per Vorgabe flach.
 - **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
   1.9.1 läuft nur bis Sodium 0.9.2, ab 1.9.2 nur ab Sodium 0.9.3: Passt das nach einem Sodium-Update nicht mehr, bricht
   `lite-bauen.sh` ab.
@@ -356,7 +382,8 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
   Simulationsweite 5, Grafik wie „schnell“, weiche Beleuchtung an, Wolken aus, Partikel verringert, Entity-Schatten aus,
   Biom-Übergang 2, Mipmaps 2, 60 FPS, VSync; dazu Sodium und Sodium Extra. Werte: `lite/options-lite.txt`. MoreCulling:
   Rahmen-Renderer aus, sonst Vorgaben der Mod (`lite/dateien/config/modpack_defaults/config/moreculling.toml`; `version = 1`
-  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). Die Grafik
+  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). 3D Maps: Karten in Rahmen flach
+  (`lite/dateien/config/modpack_defaults/config/maps3d-client.properties`). Die Grafik
   steht als „Benutzerdefiniert“ da, weil Minecraft „Schnell“ bei jedem Start neu anwenden und die Werte überschreiben würde.
 - **Tasten** wie im Hauptpack, aber nur beim ersten Start: Lite hat keine `options.txt`, die der Updater überschreibt.
   Spätere Tastenänderungen in `pack/options.txt` erreichen nur neue Lite-Installationen.

@@ -76,3 +76,9 @@ config/cinematiczoom.json  # Config von Cinematic Zoom
 config/viafabricplus/  # Config von ViaFabricPlus
 config/e4mc/  # Config von e4mc
 config/c2me.toml  # Config von C2ME
+
+# --- Mod-Wünsche 2026-12-15, nur Optik (Olaf's und 3D Maps bleiben: der Server verlangt sie)
+mods/punchymoves.pw.toml  # Spieler-Animationen in der dritten Person (Beta)
+resourcepacks/fluid-foolish.pw.toml  # Animationen für Punchy! Moves, ohne Punchy sinnlos
+resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzauberte Bücher
+mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS

@@ -307,7 +307,7 @@ hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "f526dfadd60f6b62ec408ae59f99497084d971784699d9a3414cf9f837a51e09"
+hash = "2f306050bb9c6df7e6b75e4fcbd6485c1c56148a4bba99bdd5e2dbf03454fc00"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -328,6 +328,10 @@ hash = "2a199f8d676b3ee87a5f8d88a704c43f903e0e46c2e8d4970a90c327f6ab3b2e"
 [[files]]
 file = "config/quick-pack.json"
 hash = "2ebd9f3b7f57a7d298b95373ee240953d7764b301e4375817ef53a1230f53d06"
+
+[[files]]
+file = "config/relativeblocks.json"
+hash = "35cd7c418823391f5341a33f3250a022ae398630b52f5fc6fd2c5641763d09a6"
 
 [[files]]
 file = "config/respackopts/_respackopts.conf"
@@ -444,6 +448,11 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 [[files]]
 file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
+
+[[files]]
+file = "mods/3d-maps.pw.toml"
+hash = "d1b8bbf27d1081329ab8c780cb503ab03cf102e1dd227a05a58b129ae24509a7"
+metafile = true
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -911,6 +920,11 @@ hash = "a56f2d77bd25309bbdc032d95a4dadcc6be31238279a6120172198c5a9bdf2a0"
 metafile = true
 
 [[files]]
+file = "mods/olafs-relatively-placed-blocks.pw.toml"
+hash = "c5ade27946967dde04304d8ca99e7b3852f72205d153b552a4ca32df44842c75"
+metafile = true
+
+[[files]]
 file = "mods/opencraft-biom-namen-1.0.0.jar"
 hash = "420d1fe318c79636bca190179197ab9ffe410cac91b695f1aa0f1a039086495f"
 
@@ -963,6 +977,11 @@ hash = "5b28d08bc464b988daafde0826385124a2c8818a3ac49af8a963d44f55457822"
 metafile = true
 
 [[files]]
+file = "mods/punchymoves.pw.toml"
+hash = "1fbf2ae877574d1f85de5cba504519a9db35536a076a1deeafc87c5d0b96299a"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "b3c1a801fd92ba2ffcb9b73a8d8d2f13ec6912f70445f492453502734e4d143e"
 metafile = true
@@ -995,6 +1014,11 @@ metafile = true
 [[files]]
 file = "mods/rrls.pw.toml"
 hash = "9aff010771d11ec9fe4980ff0d746cbca61854fc638daeef73c057f4fafb39bf"
+metafile = true
+
+[[files]]
+file = "mods/rustling-leaves.pw.toml"
+hash = "18ae06ff70f2acb998887c35aefe04beec010d6388214ed136d0d9cbdc1d22bd"
 metafile = true
 
 [[files]]
@@ -1194,11 +1218,16 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "9d0ace7cf744386d50dad4bdd9890bd585d5cce302e429982173dd92fd3e6f84"
+hash = "cd04206e9b4786c432c759ba5fff183a23f606507fc8eb37317d6a5e0f9d0b9e"
 
 [[files]]
 file = "resourcepacks/Redstone Tweaks 2.5.6.zip.rpo"
 hash = "782724af92bebe5de5a06fd4d061fcf6fe7794b0460a0a09a3769f3eeb96c4f7"
+
+[[files]]
+file = "resourcepacks/beautiful-enchanted-books.pw.toml"
+hash = "511f8da90e22bf86fd1f8f23ca1c2193bb5abb1c23c2f7fdf4a92aa74af08e8a"
+metafile = true
 
 [[files]]
 file = "resourcepacks/connected-paths.pw.toml"
@@ -1218,6 +1247,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "43bf7103961332b7032ccb9193aca3874266a0a528830113037a29bcbc697eb9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fluid-foolish.pw.toml"
+hash = "34310e2f6a23826bbfd594f157ba8dfa2d9b2baeb1c1e85bf1f959ad0f559b7b"
 metafile = true
 
 [[files]]
