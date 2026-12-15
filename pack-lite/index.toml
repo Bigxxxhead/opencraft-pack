@@ -178,6 +178,10 @@ file = "config/malilib.json"
 hash = "adee40d01584c220005fe1a71a3c2ba0d0f1a8dd6302059b6a6051a247e41197"
 
 [[files]]
+file = "config/maps3d-client.properties"
+hash = "c53e8cadcc32f58d3be14ba74c331211ac3a3a90f625e57a327c3f885d8ecd96"
+
+[[files]]
 file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
@@ -220,10 +224,6 @@ hash = "e7134a245075aa3ac7ec7cff9d02deb6bfb51987bf0ab561b1b736546f2b7f63"
 [[files]]
 file = "config/modpack_defaults/config/freecam.json"
 hash = "2b3245d89320e463a3894554d9f78d5e59cd643cd789182d4618c358108d506f"
-
-[[files]]
-file = "config/modpack_defaults/config/maps3d-client.properties"
-hash = "cb2d0391cfdef2e2320a619ca62ddede2047a34ddad049289e1fd0d385373f8a"
 
 [[files]]
 file = "config/modpack_defaults/config/minihud.json"

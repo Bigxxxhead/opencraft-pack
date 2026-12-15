@@ -339,9 +339,8 @@ voxy-server-side:ETxYoOtv
     dieselbe Datei wie am Server. Sie wirkt erst beim nächsten Spielstart und muss auf beiden Seiten gleich sein, sonst
     passen die Registries nicht. Wird die Mod entfernt, werden geteilte Felder beim Laden zu Luft, ihr Inhalt ist weg.
   - **3D Maps** (Mod-ID `maps3d`) zeichnet Karten in Rahmen dreidimensional. Server und beide Packs: Die Mod hängt an
-    jeden Rahmen mit Karte drei Entity-Daten, ein Client ohne die Mod wird beim ersten solchen Rahmen getrennt. In Lite
-    zeichnet sie per Vorgabe flach (`maps3d-client.properties`, `renderingEnabled=false`); einschalten im Spiel unter
-    Optionen → 3D Maps.
+    jeden Rahmen mit Karte drei Entity-Daten, ein Client ohne die Mod wird beim ersten solchen Rahmen getrennt. Seit
+    2026-12-16 zeichnet sie auch in Lite dreidimensional (Bighead); ausschalten im Spiel unter Optionen → 3D Maps.
   - **Punchy! Moves** (Beta) mit dem Pflicht-Resourcepack **Fluid & Foolish**: Animationen in der dritten Person. Punchy
     nennt FA Player Extension als Konflikt, das deshalb nicht im Pack ist. Lizenz ARR.
   - **Beautiful Enchanted Books** (Resourcepack): eigenes Bild je Verzauberung über das Vanilla-Itemmodell, braucht kein
@@ -408,7 +407,9 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 - **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 37 Mods, 12 Resourcepacks (mit dem eigenen Ordner
   `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 125 statt 161 Mods.
 - **Muss bleiben**, weil der Server sie verlangt: Olafs Relatively Placed Blocks samt `config/relativeblocks.json` und
-  3D Maps (siehe Abweichungen). 3D Maps zeichnet in Lite per Vorgabe flach.
+  3D Maps (siehe Abweichungen). 3D Maps zeichnet auch in Lite dreidimensional: `lite/dateien/config/maps3d-client.properties`
+  liegt direkt im Pack (nicht als Erststart-Vorgabe), damit Lite-Spieler mit der früheren flachen Vorgabe einmal
+  umgestellt werden; danach bleibt ihre eigene Wahl, bis sich die Datei im Pack ändert.
 - **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
   1.9.1 läuft nur bis Sodium 0.9.2, ab 1.9.2 nur ab Sodium 0.9.3: Passt das nach einem Sodium-Update nicht mehr, bricht
   `lite-bauen.sh` ab.
@@ -426,8 +427,7 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
   Simulationsweite 5, Grafik wie „schnell“, weiche Beleuchtung an, Wolken aus, Partikel verringert, Entity-Schatten aus,
   Biom-Übergang 2, Mipmaps 2, 60 FPS, VSync; dazu Sodium und Sodium Extra. Werte: `lite/options-lite.txt`. MoreCulling:
   Rahmen-Renderer aus, sonst Vorgaben der Mod (`lite/dateien/config/modpack_defaults/config/moreculling.toml`; `version = 1`
-  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). 3D Maps: Karten in Rahmen flach
-  (`lite/dateien/config/modpack_defaults/config/maps3d-client.properties`). Die Grafik
+  muss bleiben, sonst rechnet die Mod die Reichweiten beim Start um). Die Grafik
   steht als „Benutzerdefiniert“ da, weil Minecraft „Schnell“ bei jedem Start neu anwenden und die Werte überschreiben würde.
 - **Tasten** wie im Hauptpack, aber nur beim ersten Start: Lite hat keine `options.txt`, die der Updater überschreibt.
   Spätere Tastenänderungen in `pack/options.txt` erreichen nur neue Lite-Installationen.
