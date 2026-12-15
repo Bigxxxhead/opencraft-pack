@@ -307,7 +307,7 @@ hash = "8fb2248778a9e4821922a9511479114fd2d76fcb236791389d40ed8e6e10841c"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "2f306050bb9c6df7e6b75e4fcbd6485c1c56148a4bba99bdd5e2dbf03454fc00"
+hash = "99d691a2d62e5874928523f5dbdd3d61334bacb85e994147d58071e841afa273"
 
 [[files]]
 file = "config/moremousetweaks.json"
@@ -565,6 +565,11 @@ hash = "0a36bfdec359859dfd1eae075b95ad4dc6c2c12846f6b99fabf41d3e77718c65"
 metafile = true
 
 [[files]]
+file = "mods/centered-crosshair.pw.toml"
+hash = "a80c216a746343db69fe385de4fc8635af4d1046d9b37a024fc135608aba6af3"
+metafile = true
+
+[[files]]
 file = "mods/chat-calc-kt.pw.toml"
 hash = "328d5e7318974518ecd95782cd80bb954377ebb0812c7ffb6a0903bf6bd44f19"
 metafile = true
@@ -685,6 +690,11 @@ hash = "9cf8e441b571192db33a468c577c55c7413f207095e7ea33ef9166ff21693cd0"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-core.pw.toml"
+hash = "b2a025ee603e9514254d17fde9fe6cd3e9db58fb4c7c36ee6080ab51799449b6"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "58de3c1ea5f0102cce369ee68c1fd5cbc07640f1173a9f4d834cdf9371cac3aa"
 metafile = true
@@ -777,6 +787,11 @@ metafile = true
 [[files]]
 file = "mods/gamma-utils.pw.toml"
 hash = "5ff4040e633679e4fd95eabf041401c4b4f47df13e8f13448c67295926469d69"
+metafile = true
+
+[[files]]
+file = "mods/having-a-blast.pw.toml"
+hash = "311c316b30e4d60da42d326f5a0c040fd4285bce95b9e6baaaebb422dd786f75"
 metafile = true
 
 [[files]]
@@ -992,6 +1007,11 @@ hash = "f099f10bf7926d341f30c46328f3735822c8990431400440e5ff3618ee9d4f4f"
 metafile = true
 
 [[files]]
+file = "mods/raised.pw.toml"
+hash = "d5ffb5c5c346fcddd6e6e16dc6114c37226b72b343af48183d5fefe552674355"
+metafile = true
+
+[[files]]
 file = "mods/reach-behind.pw.toml"
 hash = "253b644e5a2363232402d1b20f04bae7f5b4e88f7ad81f7bb9670db22f659ad2"
 metafile = true
@@ -1039,6 +1059,11 @@ metafile = true
 [[files]]
 file = "mods/server_waypoint.pw.toml"
 hash = "7c4870c468bf1d49c51d0e2a319bc9ac856f4898bcb14531f1990d0e3b543589"
+metafile = true
+
+[[files]]
+file = "mods/shadow-drop.pw.toml"
+hash = "edffe14f60c8088cc12eaed1ce4a012ca309ded420279400f1d2b29fcd9746b6"
 metafile = true
 
 [[files]]
@@ -1152,6 +1177,11 @@ hash = "53cdc9b43c4b389dacb282a55c4f086093d84c25d6dc4619f8770419b857efc2"
 metafile = true
 
 [[files]]
+file = "mods/touch-and-motion.pw.toml"
+hash = "69f034c2d12e0382351130eedebd958c3cd49a795f664a5da36e64d79a231f71"
+metafile = true
+
+[[files]]
 file = "mods/ukulib.pw.toml"
 hash = "fa8fb5bee428b75bdac51411e82a7b41df9fb128f0ab5fb72c6ef7997292b8db"
 metafile = true
@@ -1197,6 +1227,11 @@ hash = "85e00f97c2d58db3167bb6608558aa956654f5b0570e0abac082a1d0d4e3c19d"
 metafile = true
 
 [[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "e5755389d77439f3ffa228f5eb399127756ee8d527074a3bfc6c4685197b242e"
+metafile = true
+
+[[files]]
 file = "mods/wind_boost_enchant.pw.toml"
 hash = "a16f78bd6757de86be97b0f585e9748eed6582ae2f36121372badea758c3b499"
 metafile = true
@@ -1218,7 +1253,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "cd04206e9b4786c432c759ba5fff183a23f606507fc8eb37317d6a5e0f9d0b9e"
+hash = "4e9e99cb4ad2ff3294b3b56c88dea109557ac7c9ab5b350f9f11f282754198c5"
 
 [[files]]
 file = "resourcepacks/Redstone Tweaks 2.5.6.zip.rpo"
@@ -1227,6 +1262,16 @@ hash = "782724af92bebe5de5a06fd4d061fcf6fe7794b0460a0a09a3769f3eeb96c4f7"
 [[files]]
 file = "resourcepacks/beautiful-enchanted-books.pw.toml"
 hash = "511f8da90e22bf86fd1f8f23ca1c2193bb5abb1c23c2f7fdf4a92aa74af08e8a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-lanterns.pw.toml"
+hash = "0ed505596b02487c4eeceb55a0146fc00edb90fb5a928059143aaa72a8cf7ff4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bushy-pinkpetals-wildflowers-leaflitter.pw.toml"
+hash = "4baf84085b9ab13524264e3a949cd97e3394d1445849be3b8ccd6c4de2c06677"
 metafile = true
 
 [[files]]
@@ -1265,6 +1310,11 @@ hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
 metafile = true
 
 [[files]]
+file = "resourcepacks/gooses-leaves.pw.toml"
+hash = "44a465c1a06d9143a1256419525681b71421f1362a27b4520fb1c52ca87b837c"
+metafile = true
+
+[[files]]
 file = "resourcepacks/ji-afk-cinematic-local/.ji-afk-source.sha256"
 hash = "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
 
@@ -1279,6 +1329,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 [[files]]
 file = "resourcepacks/ji-afk-cinematic-local/pack.mcmeta"
 hash = "75633b966d92e98ac9e0f68f7c21e6268a1725a0a0658eba64bb9124fa4fb1fe"
+
+[[files]]
+file = "resourcepacks/log-stubs.pw.toml"
+hash = "f39cb9792291ebaa66985da28e2140b66425b46a303c8fa9c2d69e10f37b2071"
+metafile = true
 
 [[files]]
 file = "resourcepacks/qraftys-capitalized-font.pw.toml"
@@ -1303,6 +1358,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/sunbathing-godrays.pw.toml"
 hash = "adc09fa8b44fac20455f1fe9d07dba2e292079822fd96ebc410f527335bf43f8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/theones-eating-animation-pack.pw.toml"
+hash = "cf3f7cfa6505147a566695966ed19a72122968048929b98ed40f923abf85c80a"
 metafile = true
 
 [[files]]

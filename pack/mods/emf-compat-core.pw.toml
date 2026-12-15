@@ -1,0 +1,13 @@
+name = "EMF Compat: Core"
+filename = "emf_compat_core_fabric_26.3_2.4.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2c7241f3b4966e66884b1297a104e928e70bf71b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9524651
+project-id = 1605113
