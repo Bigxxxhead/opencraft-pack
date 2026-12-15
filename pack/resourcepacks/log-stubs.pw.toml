@@ -1,0 +1,13 @@
+name = "Log Stubs"
+filename = "Log Stubs.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NGa7m8vH/versions/fPd6Ao3w/Log%20Stubs.zip"
+hash-format = "sha512"
+hash = "fe596120939d6a96ca48a9ab9863f8cae2b532ef680fb82469701e2f917087c2f17f4a7b5517569136cd6c7ed498f864a3342d51662d0f3079a7165d68ee9ce2"
+
+[update]
+[update.modrinth]
+mod-id = "NGa7m8vH"
+version = "fPd6Ao3w"

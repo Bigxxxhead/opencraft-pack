@@ -1,0 +1,13 @@
+name = "Raised"
+filename = "raised-fabric-26.3-6.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nCQRBEiR/versions/xTKUjV2Z/raised-fabric-26.3-6.0.3.jar"
+hash-format = "sha512"
+hash = "1033c5adac2db26b783c487e1eca76cd3923f5edc7db17d3cffa8329e1d0db2421a972ca4c5b521183858db662bbe59d2be3c7a2055e667ef6d05a2b850abcbb"
+
+[update]
+[update.modrinth]
+mod-id = "nCQRBEiR"
+version = "xTKUjV2Z"

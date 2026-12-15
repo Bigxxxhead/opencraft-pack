@@ -1,0 +1,13 @@
+name = "Having a Blast"
+filename = "havingablast-0.2.17-26.3-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f6c639663a48e933793b3369819866efe31832fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10108246
+project-id = 1715908

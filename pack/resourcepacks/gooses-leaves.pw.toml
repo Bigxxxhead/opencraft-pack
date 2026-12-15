@@ -1,0 +1,13 @@
+name = "Goose's Leaves"
+filename = "Goose's Leaves 1.1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LhUt64TP/versions/WFMIzpVu/Goose%27s%20Leaves%201.1.1.zip"
+hash-format = "sha512"
+hash = "3e46a66b978a9e599e41b128ec20b8dae0405a1c7c53ee08cf40f79d5a84f43b094498be30fc564bd0f4df019db56610f61575d80830eb98c9d7f0a236a153f7"
+
+[update]
+[update.modrinth]
+mod-id = "LhUt64TP"
+version = "WFMIzpVu"

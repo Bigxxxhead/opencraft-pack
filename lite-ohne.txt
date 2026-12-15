@@ -82,3 +82,17 @@ mods/punchymoves.pw.toml  # Spieler-Animationen in der dritten Person (Beta)
 resourcepacks/fluid-foolish.pw.toml  # Animationen für Punchy! Moves, ohne Punchy sinnlos
 resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzauberte Bücher
 mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS
+
+# --- Mod-Wünsche Welle 2 (2026-12-15): nur Optik und Bedienung
+mods/shadow-drop.pw.toml  # Schatten unter Items in Menüs
+mods/centered-crosshair.pw.toml  # Fadenkreuz exakt mittig
+mods/raised.pw.toml  # Hotbar und HUD anheben
+mods/touch-and-motion.pw.toml  # Spieler-Animationen beim Anfassen und Benutzen (CurseForge)
+mods/emf-compat-core.pw.toml  # Bibliothek für Touch'n Motion, ohne es sinnlos (CurseForge)
+mods/weather-glass.pw.toml  # Regen und Schnee an Glasscheiben, kostet FPS (CurseForge)
+mods/having-a-blast.pw.toml  # Explosionen mit Trümmern und Effekten, nur Client, kostet FPS
+resourcepacks/theones-eating-animation-pack.pw.toml  # Ess-Animation
+resourcepacks/gooses-leaves.pw.toml  # andere Blätter-Texturen
+resourcepacks/better-lanterns.pw.toml  # andere Laternen-Modelle
+resourcepacks/bushy-pinkpetals-wildflowers-leaflitter.pw.toml  # buschige Blüten und Laub am Boden
+resourcepacks/log-stubs.pw.toml  # Baumstümpfe an Stämmen

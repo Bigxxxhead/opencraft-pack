@@ -3,7 +3,7 @@
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
 
-## Mods im Pack (154)
+## Mods im Pack (161)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [CalcMod](https://modrinth.com/project/calcmod) | 1.6.0+fabric.26.3 | Client + Server |  | A calculator in your chat with shortcuts designed for Minecraft |
 | [Camera Utils](https://modrinth.com/project/camera-utils) | fabric-1.1.2+26.3 (beta) | Client |  | Helpful camera utilities |
 | [Cave Dust Rethinking](https://modrinth.com/project/cave-dust-rethinking) | 3.4.0+26.3 | Client | neu | Adds the white ash particles from the Basalt Deltas biome to caves. |
+| [Centered Crosshair](https://modrinth.com/project/centered-crosshair) | 1.6.0 | Client | neu | Centers the crosshair to be perfectly in the middle of the screen |
 | [Chat Calc](https://modrinth.com/project/chat-calc-kt) | 4.2.5 | Client |  | The *fastest* calculator around; built right into your chat; just type in and you'll see your answer! |
 | [Chat Heads](https://modrinth.com/project/chat-heads) | 1.3.2 | Client |  | See who you're chatting with! |
 | [Chest Tracker (Unofficial port)](https://modrinth.com/project/chest-tracker-port) | 2.8.4+26.3 | Client | neu | Client side item storage - remember where you've put things. Unofficial port Chest Tracker. |
@@ -58,6 +59,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [e4mc](https://modrinth.com/project/e4mc) | 6.2.3-fabric-modern | Client |  | Open a LAN server to anyone, anywhere, anytime. |
 | [Easy Shulker Boxes](https://modrinth.com/project/easy-shulker-boxes) | 26.3.3 | Client + Server | neu | Supercharge shulker boxes with browsing, inserting and extracting contents directly from your inventory. |
 | [Elytra Trims](https://modrinth.com/project/elytra-trims) | 4.9.6 | Client + Server | neu | Customizable elytra mod with trims, banner patterns and more! |
+| [EMF Compat: Core](https://www.curseforge.com/minecraft/mc-mods/emf-compat-core) (CurseForge) | 2.4.0 | Client | neu | Bibliothek für Touch'n Motion (Kompatibilität mit Entity Model Features) |
 | [Enchantment Descriptions](https://modrinth.com/project/enchantment-descriptions) | 26.3.0.2 | Client |  | Provides a way to get enchantment descriptions from enchanted books. |
 | [Entity Culling](https://modrinth.com/project/entityculling) | 1.12.3 | Client | aktualisiert | Using async path-tracing to hide Block-/Entities that are not visible |
 | [Entity Selection Outlines](https://modrinth.com/project/entity-outlines) | 1.1.0+26.3-fabric | Client |  | Adds an outline when targeting certain entities including item frames, cushions, paintings, leash knots, armour stands, and end crystals. Client side and configurable! |
@@ -75,6 +77,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Freecam](https://modrinth.com/project/freecam) | 1.5.0-alpha.2 (alpha) | Client |  | A highly customizable freecam mod. |
 | [Fzzy Config](https://modrinth.com/project/fzzy-config) | 0.7.7+fix3+26.3 | Client + Server | neu | Config API with automatic GUIs, powerful validation options, server-client sync, and more! |
 | [Gamma Utils (Fullbright)](https://modrinth.com/project/gamma-utils) | 3.2.0+Fabric | Client |  | Gamma / Brightness / Night Vision mod, making it easy to see in the dark. Basically Fullbright for Fabric and NeoForge. |
+| [Having a Blast](https://www.curseforge.com/minecraft/mc-mods/having-a-blast) (CurseForge, von Profet) | 0.2.17 (beta) | Client | neu | Explosionen mit Trümmern, Staub und Effekten |
 | [Here 'n' There](https://modrinth.com/project/herenthere) | 3.104.0+26.3 | Client |  | Quickly insert coordinates in chat messages or commands using keywords. |
 | [Horseman](https://modrinth.com/project/horseman) | 1.7.9 | Client + Server | neu | Improved horses: faster hitching, smooth riding, QOL features and more... |
 | [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) | 1.17.1+26.3-fabric | Client |  | Speed up immediate mode rendering in Minecraft |
@@ -117,6 +120,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Punchy! Moves](https://modrinth.com/project/punchymoves) | 1.1 (beta) | Client | neu | A mod that adds various third person animations and dynamic third person camera. Brother mod of Punchy! |
 | [Puzzles Lib](https://modrinth.com/project/puzzles-lib) | 26.3.16 | Client + Server | neu | Why is it called Puzzles? That's the puzzle. |
 | [quick pack](https://modrinth.com/project/quick-pack) | fabric-1.5.1+26.3 | Client + Server |  | Optimize datapack / resourcepack zip file loading times |
+| [Raised](https://modrinth.com/project/raised) | 6.0.3 | Client | neu | Move around your HUD and fix the broken hotbar selection indicator! |
 | [Reach Behind](https://modrinth.com/project/reach-behind) | 26.3.0 | Client + Server | neu | Click through decorations and interact with the blocks behind them. |
 | [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) | mc26.3-2.2.5+fabric | Client |  | Alternative Options Menu for Sodium |
 | [Reimagined Intro v4](https://modrinth.com/project/reimagined-intro) | 4.0.0-fabric-26.3 | Client | neu | Reimagine your Minecraft startup with a sleek new cinematic sequence! |
@@ -127,6 +131,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Scribble](https://modrinth.com/project/scribble) | 2.1.0-beta1+mc26.3 (beta) | Client |  | Expertly edit your books with rich formatting options, page utilities and more! |
 | [Searchables](https://modrinth.com/project/searchables) | 1.0.2 | Client |  | Searchables is a library mod that adds helper methods that allow for searching and filtering elements based on components, as well as offering built in auto-complete functionality. |
 | [Server Waypoint](https://modrinth.com/project/server_waypoint) | 4.1.0 | Client + Server | neu | Sync server waypoints to Xaero's maps and VoxelMap, and teleport to waypoints on other servers behind Velocity. Commands and navigation work without the client mod. |
+| [Shadow Drop](https://modrinth.com/project/shadow-drop) | 3.0.4 | Client | neu | Adds drop shadows to items in GUIs. |
 | [Shogi](https://modrinth.com/project/shogi) | 26.3.0.3+fabric-26.3 | Client + Server |  | Rule-based, contextually dynamic configuration options for supported mods. |
 | [Shulker Box Tooltip](https://modrinth.com/project/shulkerboxtooltip) | 5.4.2+26.3-fabric | Client + Server |  | View the contents of shulker boxes from your inventory |
 | [Simple Fog Control](https://modrinth.com/project/simplefog) | 2.0.15 | Client |  | Allows simple control over water, nether and terrain fog. |
@@ -150,6 +155,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Texture Builder](https://modrinth.com/project/texture-builder) | 1.1.0 | Client | neu | PA9 Texture Builder is a client-side Fabric mod for Minecraft Java Edition 26.4 that automates weighted block texture variation while building, working in survival, creative, and vanilla multiplayer. |
 | [Tightfire](https://modrinth.com/project/tightfire) | 1.0-SNAPSHOT | Client |  | Makes fire render tighter against blocks like slabs and fences |
 | [Time & Weather Changer](https://modrinth.com/project/time-weather-changer) | 1.3.5+26.3-fabric | Client |  | A lightweight timechanger, which allows you to change the client-side time and weather |
+| [Touch'n Motion](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion) (CurseForge) | 1.0.5 | Client | neu | Spieler-Animationen beim Anfassen und Benutzen von Blöcken und Items |
 | [uku's Armor HUD](https://modrinth.com/project/ukus-armor-hud) | 0.14.0+mc26.3-fabric | Client |  | Minimalist vanilla-like widget to display your armor items and their durability. Forked by uku. |
 | [ukulib](https://modrinth.com/project/ukulib) | 2.2.0+26.3-fabric | Client |  | small utility library used in my mods |
 | [Vehicle Upgrade](https://modrinth.com/project/vehicle-upgrade) | 26.3.0 | Client + Server | neu | Bring tons of quality-of-life improvements to your rides. Enjoy more reliable, and more capable mounts. |
@@ -158,22 +164,27 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [voxy](https://modrinth.com/project/voxy) | 0.2.20-beta (beta) | Client | aktualisiert | A Level of Detail rendering mod |
 | [Voxy Server Side](https://modrinth.com/project/voxy-server-side) | 0.24.0 | Client + Server | neu | Render distant Voxy LODs on servers |
 | [Waystones](https://modrinth.com/project/waystones) | 26.3.0.1+fabric-26.3 | Client + Server |  | Teleport from waystone to waystone or craft magical scrolls to warp. |
+| [Weather Glass](https://www.curseforge.com/minecraft/mc-mods/weather-glass) (CurseForge) | 0.6.2 | Client | neu | Regentropfen und Schnee auf Glas, wenn man durch Scheiben schaut |
 | [Wind Boost Enchantment](https://modrinth.com/project/wind_boost_enchant) | v2.3+mod | Client + Server |  | Allows one to Enchant the Harness with a Custom Enchant to make Happy Ghasts Faster |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) | 3.9.7+26.3-fabric | Client + Server |  | A builder-based configuration library for Minecraft! |
 | [Zoomify (Zoom)](https://modrinth.com/project/zoomify) | 2.16.3+26.3 | Client |  | A zoom mod with infinite customizability. |
 
-## Resourcepacks (16)
+## Resourcepacks (21)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
 | [(Bee's) Fancy Crops](https://modrinth.com/project/fancy-crops) | 1.4 | Client | neu | My take on prettier farming, compatible with mods |
 | [Beautiful Enchanted Books](https://modrinth.com/project/beautiful-enchanted-books) | 9.0.0 | Client | neu | This resource pack aims to improve the appearance of enchanted books, now each one will be different! |
+| [Better Lanterns](https://modrinth.com/project/better-lanterns) | 1.4.0 | Client | neu | Improves lanterns and chains models with an enhanced 3D look for a more immersive experience. |
+| [Bushy pink petals, wildflowers & leaf litter](https://modrinth.com/project/bushy-pinkpetals-wildflowers-leaflitter) | 1.0.1 | Client | neu | Make pink petals, wildflowers, and fallen leaves thick! |
 | [Connected Paths](https://modrinth.com/project/connected-paths) | 3.1.1+mc26.2-26.3 | Client | neu | Connect path-like blocks with Continuity mod |
 | [Enchant Icons](https://modrinth.com/project/enchant-icons-countxd) | 1.3 | Client | neu | makes enchantment names have icons and colors for enchanted books and items and colored enchanting |
 | [Enchantment Glows](https://modrinth.com/project/enchantment-glows) | 1.13 | Client | neu | Adds a glowing visual effect to enchanted tools |
 | [Fluid & Foolish](https://modrinth.com/project/fluid-foolish) | 1.0.1 | Client | neu | Powered by Punchy! Moves, Fluid & Foolish brings Silly Moves back and overhauls every action! Move fluidly, act foolish! :D |
 | [Fresh Animations](https://modrinth.com/project/fresh-animations) | 1.11.2 | Client | neu | Make your game like the trailers! Dynamic animated entities to freshen your Minecraft experience. |
 | [Fresh Animations: Extensions](https://modrinth.com/project/fresh-animations-extensions) | 1.10.2 | Client | neu | A combination of offical extension packs for Fresh Animations |
+| [Goose's Leaves](https://modrinth.com/project/gooses-leaves) | 1.1.1 | Client | neu | Make your Leaves a little Leafier! |
+| [Log Stubs](https://modrinth.com/project/log-stubs) | 3 | Client | neu | Gives logs a chance of spawning with a stub on one of the sides of it. |
 | [qrafty's Capitalized Font](https://modrinth.com/project/qraftys-capitalized-font) | 4.1 | Client | neu | This pack replaces lowercase letters with a smaller version of the capitalized letters, as seen on some servers. 🫐 |
 | [Recolourful Containers GUI + HUD](https://modrinth.com/project/recolourful-containers-gui) | 3.1.4 | Client | neu | Do you want more immersive, more interesting, more colourful GUIs and HUD? Than this pack is for you! |
 | [Redstone Tweaks](https://modrinth.com/project/redstone-tweaks) | 2.5.6 | Client |  | A resource pack made to enhance your redstone experience |
@@ -181,6 +192,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Resourcepack Archive](https://modrinth.com/project/vinc-resource-packs) | 0.6.0 | Client |  | Resourcepack Archive for the CC Mische |
 | [Simple Grass Flowers](https://modrinth.com/project/simple-grass-flowers) | 2.0.0 | Client | neu | Gives Grass, Podzol, Mycelium, Crimson Nylium, and Warped Nylium vanilla-friendly flowers, clovers, and rocks! |
 | [Sunbathing Godrays](https://modrinth.com/project/sunbathing-godrays) | 1.14 | Client | neu | Adds godrays to Minecraft! requires polytone |
+| [Theone's Eating Animation Pack](https://modrinth.com/project/theones-eating-animation-pack) | 1.0 | Client | neu | A texture pack that adds sprite animations for edible and drinkable items. |
 | [Xtr3am Animated Totems](https://modrinth.com/project/xtr3am-animated-totems) | 1.0.0-cycle | Client | neu | 12 animated totem styles in normal and Warden versions, plus smooth Cycle packs. Flames, glowing eyes, colored pops and a gradient name. 1.21.11+ |
 
 ## Shaderpacks (2)
@@ -326,6 +338,24 @@ voxy-server-side:ETxYoOtv
   - **Rustling Leaves**: Blätter fallen und lassen sich durchwaten, nur Client. Läuft mit Fabric API und Forge Config API
     Port, die schon im Pack sind.
   - Punchy, Fluid & Foolish, Beautiful Enchanted Books und Rustling Leaves nicht in OpenCraft Lite (Optik, Leistung).
+- **Mod-Wünsche Welle 2 (2026-12-15, Bighead):**
+  - **Having a Blast** von Profet, nur auf CurseForge: <https://www.curseforge.com/minecraft/mc-mods/having-a-blast>
+    (Datei 10108246, Beta). Die Lizenz erlaubt Modpacks mit Nennung und Link, darum hier. Nur im Hauptpack, nur Client
+    (`side = "client"`): Trümmer und Effekte brauchen keinen Server-Teil (keine eigenen Pakete). Der Server-Teil der Mod
+    wäre nur der Wiederaufbau nach Explosionen, ab Werk aus; er ist nicht am Server (infra-vps README „Explosionen“).
+  - **Touch'n Motion** (mit **EMF Compat: Core**) und **Weather Glass** kommen von CurseForge (packwiz `curseforge`,
+    Dateien mit fester ID). Alle vier CurseForge-Projekte erlauben das Laden durch Dritte: der Installtest holt sie
+    ohne Handarbeit.
+  - **Resourcepack-Reihenfolge** (weiter unten gewinnt): Bushy über Simple Grass Flowers (beide ändern
+    `wildflowers.png`), Goose's Leaves über Redstone Tweaks (14 gemeinsame Blätter-Zustände; die
+    Laub-Abstandsanzeige von Redstone Tweaks entfällt dort), Better Lanterns, Log Stubs und Theone's ohne
+    Überschneidung, Theone's bei den Animations-Packs. Mit Welle 1 in einer `options.txt`-Änderung, damit die
+    Einstellungen nur einmal zurückgesetzt werden.
+  - **Immersive Paintings** angehalten: bringt fabric-permissions-api 0.7.2 mit, LuckPerms am Server (5.5.85) kennt nur
+    0.7.0; im Vollserver fielen jede Rechteprüfung und 2491 Datapack-Funktionen aus, der Server stürzte beim ersten
+    Beitritt ab.
+  - Shadow Drop, Centered Crosshair, Raised, Touch'n Motion, EMF Compat: Core, Weather Glass, Having a Blast und die
+    fünf neuen Resourcepacks nicht in OpenCraft Lite.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
 - **Am Testserver:** Voxy Server Side 0.24.0 mit Voxy 0.2.20, Bobby neben Voxy, Inventory Tabs Next neben Client Sort, ImmediatelyFast mit Visuality, Better Combat mit Mouse Tweaks. Die Metadaten melden keine Unverträglichkeit.
 
@@ -361,8 +391,8 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 
 - **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
   Sie aktualisiert sich wie das Hauptpack bei jedem Start.
-- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 30 Mods, 7 Resourcepacks, beide Shaderpacks und die
-  Configs dazu. Mit der Zugabe MoreCulling 125 statt 154 Mods.
+- **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 37 Mods, 12 Resourcepacks (mit dem eigenen Ordner
+  `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 125 statt 161 Mods.
 - **Muss bleiben**, weil der Server sie verlangt: Olafs Relatively Placed Blocks samt `config/relativeblocks.json` und
   3D Maps (siehe Abweichungen). 3D Maps zeichnet in Lite per Vorgabe flach.
 - **Dazu:** MoreCulling 1.9.1 (`lite/dateien/mods/`). ModernFix selbst hat für Fabric 26.3 keine Fassung. MoreCulling
