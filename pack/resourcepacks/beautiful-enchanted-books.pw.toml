@@ -1,0 +1,13 @@
+name = "Beautiful Enchanted Books"
+filename = "Beautiful Enchanted Books - MC 26.1.2 - 9.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/VDTtLGSV/versions/qkLHHRk7/Beautiful%20Enchanted%20Books%20-%20MC%2026.1.2%20-%209.0.0.zip"
+hash-format = "sha512"
+hash = "cd1eceb0ac3a0a24e472e4389d22ca4ee5934335166ae04187bd14c3628d6f9deacb172bc9e91a5d005c0d4a323d15e26c35ac6fbe11237e981d9d3d5f14bde5"
+
+[update]
+[update.modrinth]
+mod-id = "VDTtLGSV"
+version = "qkLHHRk7"

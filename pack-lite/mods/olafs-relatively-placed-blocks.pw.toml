@@ -1,0 +1,13 @@
+name = "Olafs Relatively Placed Blocks"
+filename = "olafsrelativeblocks-2.0.2+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ev5ltlL2/versions/wd2sGvWD/olafsrelativeblocks-2.0.2%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "5a80dc2b3267f71b4a92ca14ff8478fa28d702db5164a7c200c02fb55547f76028849d0d475e9dfa23d935e4972433a225812fd98bba7f2d35a7ac4926cc785a"
+
+[update]
+[update.modrinth]
+mod-id = "ev5ltlL2"
+version = "wd2sGvWD"

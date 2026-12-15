@@ -1,0 +1,16 @@
+{
+  "_about": [
+    "Olaf's Relatively Placed Blocks: blocks to keep out. Everything else is decided by shape.",
+    "Entries are block ids. Four forms work:",
+    "  \"minecraft:rail\"         one block",
+    "  \"somemod:*\"              every block of a mod",
+    "  \"*:*_fence\"              a pattern; * stands for anything",
+    "  \"#minecraft:flowers\"     every block in a block tag (never_share only)",
+    "never_share: blocks that may never share a space, by relative placement or as a mixed slab. Read again on /reload.",
+    "no_orthostats: slabs that get no orthostat (vertical slab). Takes effect on the next game start."
+  ],
+  "never_share": [],
+  "no_orthostats": [
+    "*:*"
+  ]
+}
