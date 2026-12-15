@@ -82,6 +82,7 @@ mods/punchymoves.pw.toml  # Spieler-Animationen in der dritten Person (Beta)
 resourcepacks/fluid-foolish.pw.toml  # Animationen für Punchy! Moves, ohne Punchy sinnlos
 resourcepacks/beautiful-enchanted-books.pw.toml  # eigene Bilder für verzauberte Bücher
 mods/rustling-leaves.pw.toml  # Blätter bewegen sich beim Durchlaufen, kostet FPS
+config/rustling_leaves-client.toml  # Config von Rustling Leaves (im Hauptpack abgeschaltet)
 
 # --- Mod-Wünsche Welle 2 (2026-12-15): nur Optik und Bedienung
 mods/shadow-drop.pw.toml  # Schatten unter Items in Menüs

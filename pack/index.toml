@@ -342,6 +342,10 @@ file = "config/rrls.toml"
 hash = "e640a0284af42c946e5495440466beae329f32f9b7aa068a9d1d51559b9624f8"
 
 [[files]]
+file = "config/rustling_leaves-client.toml"
+hash = "481d4e6d6692e0e6d5abddb12f6a4ddbd7eb5fa6e85c25c9d69f3699bb26da3c"
+
+[[files]]
 file = "config/scribble.client.json"
 hash = "49f2ca900240f2c3d831a682439d10083276256590b9c558cf13052f50286276"
 

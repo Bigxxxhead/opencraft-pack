@@ -337,6 +337,9 @@ voxy-server-side:ETxYoOtv
     CIT. In der Auswahl direkt über Enchant Icons, Enchantment Glows bleibt darüber (keine gemeinsamen Dateien).
   - **Rustling Leaves**: Blätter fallen und lassen sich durchwaten, nur Client. Läuft mit Fabric API und Forge Config API
     Port, die schon im Pack sind.
+    Seit 2026-12-15 abends abgeschaltet (Bighead nach dem Client-Test: zu viel Laub am Boden), die Mod bleibt drin:
+    `config/rustling_leaves-client.toml` mit `maxLeaves = 0` (laut Mod schaltet das sie ab), dazu kein Laubteppich,
+    keine Laubhaufen, Vanilla-Laubstreu bleibt flach, kein Rechen, kein Rascheln. Wieder an: die Datei aus dem Pack nehmen.
   - Punchy, Fluid & Foolish, Beautiful Enchanted Books und Rustling Leaves nicht in OpenCraft Lite (Optik, Leistung).
 - **Mod-Wünsche Welle 2 (2026-12-15, Bighead):**
   - **Having a Blast** von Profet, nur auf CurseForge: <https://www.curseforge.com/minecraft/mc-mods/having-a-blast>
