@@ -202,6 +202,17 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Complementary Shaders - Reimagined](https://modrinth.com/project/complementary-reimagined) | r5.9.3 | Client |  | Preserving the elements of Minecraft with exceptional quality, detail, and performance. |
 | [Complementary Shaders - Unbound](https://modrinth.com/project/complementary-unbound) | r5.9.3 | Client |  | Transforming the visuals of Minecraft with exceptional quality, detail, and performance. |
 
+Shader-Vorgaben (2026-12-15): Iris wählt per `config/iris.properties` das Zip, ab Werk aus (Taste K). Seine Einstellungen
+liest Iris aus `shaderpacks/<Zip-Name>.txt`, also `ComplementaryReimagined_r5.9.3.zip.txt` und
+`ComplementaryUnbound_r5.9.3.zip.txt`. Beide sind die frühere OpenCraft-Vorgabe („… + EP + OpenCraft.txt“, die nie
+griff, weil kein Shaderpack so hieß), ohne die Optionen, die es nur mit Euphoria Patches gibt, und mit den
+Qualitätsreglern auf Standard der Shader (Schatten 2, kein farbiges Licht, Lichtstrahlen, Details und Wolken 2, kein
+anisotroper Filter, keine World-Space-Spiegelungen), Schattenweite 128 statt 256, ohne Umrisslinien an den
+Blockkanten (`WORLD_OUTLINE`, Shader-Standard aus; Bighead wollte sie weg). Im Index `preserve = true`: Sie kommt nur
+zu Spielern, die noch keine eigene Datei haben, und überschreibt keine eigenen Shader-Einstellungen.
+Bei einer neuen Complementary-Version heißt das Zip anders: Dann die Dateien umbenennen.
+`iris.properties` bleibt bewusst unverändert: Jede Änderung daran schaltet bei allen die Shader wieder aus.
+
 ## Nur auf dem Server (26, kommt in `MODRINTH_PROJECTS`)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |

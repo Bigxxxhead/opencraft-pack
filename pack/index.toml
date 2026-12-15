@@ -1385,12 +1385,14 @@ hash = "08826168cb49a992d205c19cc31e34a54b7e8b00947db214dac00b2f3974db3e"
 metafile = true
 
 [[files]]
-file = "shaderpacks/CompReimagined_r5.9.3 + EP + OpenCraft.txt"
-hash = "6e38a181354536a6ecaaa76922f55577ef9e6e995edf434b47c08e1aa2e9b3c3"
+file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
+hash = "bfe68deb3e04ece1961187a71c7d49011930035d1eb9c9fc70157219487f8921"
+preserve = true
 
 [[files]]
-file = "shaderpacks/CompUnbound_r5.9.3 + EP + OpenCraft.txt"
-hash = "d2475640839a977fadcfe7dcad88b836652d1ff5f133b898a886ec1d8ea3d57e"
+file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt"
+hash = "67bbf6ddd7a32907cf24c7f2f25219dd5fc2d2f0e2a90712037cf324fbb280af"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

@@ -12,8 +12,8 @@ mods/irissearch.pw.toml  # Suche in den Iris-Menüs, ohne Iris sinnlos
 mods/euphoria-patches.pw.toml  # Aufsatz für die Complementary-Shader
 shaderpacks/complementary-reimagined.pw.toml  # Shaderpack
 shaderpacks/complementary-unbound.pw.toml  # Shaderpack
-shaderpacks/CompReimagined_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
-shaderpacks/CompUnbound_r5.9.3 + EP + OpenCraft.txt  # Einstellungen zum Shaderpack
+shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt  # Einstellungen zum Shaderpack
+shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt  # Einstellungen zum Shaderpack
 config/iris.properties  # Config von Iris
 config/iris-excluded.json  # Config von Iris
 config/irisSearchSettings.toml  # Config von Iris & Oculus Search
