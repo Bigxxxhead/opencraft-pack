@@ -417,7 +417,8 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
   gesehene Gebiete und zeigt sie bei höherer Sichtweite weiter (bis 32, `config/bobby.conf` wie im Hauptpack).
   `lite-bauen.sh` hängt an `mods/bobby.pw.toml` einen `[option]`-Block (`optional = true`, `default = true`). Ohne
   Updater-Fenster (`-g`) übernimmt packwiz-installer die Vorgabe und holt Bobby samt Config (geprüft 2026-12-16 an einer
-  Kopie der Lite-Instanz).
+  Kopie der Lite-Instanz). Mit Fenster (Prism-Start) bietet er Bobby beim ersten Start mit dieser Fassung zur Auswahl an,
+  vorbelegt an (gesehen 2026-12-16).
 - **Bekannter Fehler, per Vorgabe umgangen (Bighead 2026-12-14):** MoreCulling rechnet bei Rahmen mit einer Position, die
   Fast Item Frames nicht einträgt. Blöcke in Rahmen verlieren Seitenflächen
   ([MoreCulling #424](https://github.com/FxMorin/MoreCulling/issues/424)); laut Jar-Code verschwinden je nach
