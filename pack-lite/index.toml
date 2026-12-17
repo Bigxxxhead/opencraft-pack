@@ -842,6 +842,11 @@ hash = "a60445c98a3a1412a6429357cb70302af6505165049f57f29b81b1489c4673b9"
 metafile = true
 
 [[files]]
+file = "mods/signed-paintings.pw.toml"
+hash = "547232537172c658f0738d1e2a84f55bd44747a7724d12fa050adc4a781275c1"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
 metafile = true

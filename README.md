@@ -3,7 +3,7 @@
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
 
-## Mods im Pack (161)
+## Mods im Pack (162)
 
 | Name | Version | Seite | Stand | Zweck (Beschreibung des Projekts) |
 |---|---|---|---|---|
@@ -134,6 +134,7 @@ Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite
 | [Shadow Drop](https://modrinth.com/project/shadow-drop) | 3.0.4 | Client | neu | Adds drop shadows to items in GUIs. |
 | [Shogi](https://modrinth.com/project/shogi) | 26.3.0.3+fabric-26.3 | Client + Server |  | Rule-based, contextually dynamic configuration options for supported mods. |
 | [Shulker Box Tooltip](https://modrinth.com/project/shulkerboxtooltip) | 5.4.2+26.3-fabric | Client + Server |  | View the contents of shulker boxes from your inventory |
+| [Signed Paintings](https://modrinth.com/project/signed-paintings) | 1.2.17-mc26.3 | Client | neu | Display web images as vanilla-like paintings using signs, Scale images automatically for a pixelated look! |
 | [Simple Fog Control](https://modrinth.com/project/simplefog) | 2.0.15 | Client |  | Allows simple control over water, nether and terrain fog. |
 | [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) | fabric-2.6.27+26.3 (beta) | Client + Server | neu | A working voice chat in Minecraft! |
 | [Slot Cycler](https://modrinth.com/project/slot-cycler) | 26.3.0 | Client | neu | Nine hotbar slots aren't enough for you? Now you can cycle your whole inventory! |
@@ -366,7 +367,13 @@ voxy-server-side:ETxYoOtv
     Einstellungen nur einmal zurückgesetzt werden.
   - **Immersive Paintings** angehalten: bringt fabric-permissions-api 0.7.2 mit, LuckPerms am Server (5.5.85) kennt nur
     0.7.0; im Vollserver fielen jede Rechteprüfung und 2491 Datapack-Funktionen aus, der Server stürzte beim ersten
-    Beitritt ab.
+    Beitritt ab. Am 2026-12-17 erneut geprüft: für 26.3 weiter nur diese Fassung, LuckPerms neuer erst für 26.4.
+  - **Signed Paintings** statt Immersive Paintings (2026-12-17, Bighead): eigene Bilder per Bild-Link auf einem Schild
+    (auch Banner und Schilde per Umbenennen), Größe und Lage im Schild-Menü. Nur Client (`side = "client"`), der Server
+    bleibt unberührt. Ab Werk lädt die Mod nur von imgur, freeimage.host, imgbb, Wikimedia und web.archive.org; für
+    andere Seiten fragt sie den Spieler (`/paintings:domain trust …`). Lästige Bilder blendet `/paintings:block add
+    <url>` aus. Wer die Mod nicht hat, sieht nur den Link-Text. Lizenz LGPL-3.0. Auch in OpenCraft Lite, sonst sähen
+    Lite-Spieler nur Links.
   - Shadow Drop, Centered Crosshair, Raised, Touch'n Motion, EMF Compat: Core, Weather Glass, Having a Blast und die
     fünf neuen Resourcepacks nicht in OpenCraft Lite.
 - **Server Waypoint:** fragt Rechte über `me/lucko/fabric/api/permissions` ab (Klassen im Jar). Automatischer Xaero-Abgleich am Testclient prüfen.
@@ -405,7 +412,7 @@ mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `p
 - **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
   Sie aktualisiert sich wie das Hauptpack bei jedem Start.
 - **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 36 Mods, 12 Resourcepacks (mit dem eigenen Ordner
-  `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 126 statt 161 Mods.
+  `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 127 statt 162 Mods.
 - **Muss bleiben**, weil der Server sie verlangt: Olafs Relatively Placed Blocks samt `config/relativeblocks.json` und
   3D Maps (siehe Abweichungen). 3D Maps zeichnet auch in Lite dreidimensional: `lite/dateien/config/maps3d-client.properties`
   liegt direkt im Pack (nicht als Erststart-Vorgabe), damit Lite-Spieler mit der früheren flachen Vorgabe einmal
