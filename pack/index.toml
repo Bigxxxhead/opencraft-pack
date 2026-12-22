@@ -43,7 +43,7 @@ hash = "0e75d20c5eda65a36bb2fbffe77b2b1b93d3779d8aed377419cb4829efdecf10"
 
 [[files]]
 file = "config/bigsignwriter/config.json"
-hash = "d1bdb59b450b12a349a78a997419f88be66fb0c744c55389e4ea0c2d46996bc3"
+hash = "da78636cad20bac25604bb70ced22e708c83186add5dde5a8583316e439c0925"
 
 [[files]]
 file = "config/boatiview/client.toml"

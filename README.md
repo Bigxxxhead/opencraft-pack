@@ -397,6 +397,16 @@ packwiz-installer ersetzt eine Datei, wenn sich ihr Stand im Pack geändert hat,
 
 **Axiom-Tipp bei vorhandener Installation abschalten:** Spiel schließen, in `config/axiom/axiom.json` `"showOpenConfigTip": true` auf `false` setzen. Oder die Datei löschen: Beim nächsten Start kommt die Pack-Fassung, eigene Axiom-Tasten und Fensteranordnung gehen dabei verloren.
 
+## Schild-Menü: Big Sign Writer und Signed Paintings (2026-12-22)
+
+Beide Mods legen Knöpfe ins Schild-Menü. Mit der Vorgabe von Big Sign Writer (Leiste über „Fertig“) lag die Schriftleiste
+genau auf dem Knopf „Bild erstellen“ von Signed Paintings, im Bild-Modus ragten ☰ und ☻ in dessen Regler-Spalten.
+Pack-Vorgabe in `config/bigsignwriter/config.json` (Haupt und Lite): Leiste oben mittig, `buttonsAlignmentY: 0.0`,
+`buttonsY: 5`, `buttonsWidth: 130`. Nachgerechnet für GUI-Breiten ab 416 (1080p, 1440p, 4K, 1366×768, 1600×900 bei
+automatischer GUI-Größe), Bighead-Test mit Screenshots 2026-12-22. Zu eng bleibt es nur bei GUI-Breite 320 (z. B.
+1280×1024). Die Datei hat kein `preserve`: Sie wird bei allen einmal ersetzt. Der Breiten-Regler im ☰-Menü von Big Sign
+Writer beginnt bei 200; wer ihn verschiebt, hat die Überlappung im Bild-Modus wieder.
+
 ## OpenCraft Lite
 
 Leichtes Pack für schwache Rechner: ohne Shader, LOD-Fernsicht (Voxy) und die meisten Effekte. Gleicher Server, gleiche Welt; am

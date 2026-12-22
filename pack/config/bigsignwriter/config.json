@@ -1,10 +1,10 @@
 {
   "configVersionDontTouch": 3,
   "buttonsX": 0,
-  "buttonsY": 120,
-  "buttonsWidth": 200,
+  "buttonsY": 5,
+  "buttonsWidth": 130,
   "buttonsAlignmentX": 0.5,
-  "buttonsAlignmentY": 0.25,
+  "buttonsAlignmentY": 0.0,
   "fontSelectorCoversDoneButton": true,
   "fontSelectorOpensScrolledUp": true,
   "displayFontHeights": true,
