@@ -11,7 +11,7 @@
   "extendedMusic": true,
   "modEnabled": true,
   "enableLetterbox": true,
-  "sleepLetterboxMode": "MODERATE",
+  "sleepLetterboxMode": "DISABLED",
   "fishingCinematicEnabled": true,
   "fishingCinematicThresholdSeconds": 10,
   "chatVisibility": "VISIBLE",
