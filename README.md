@@ -2,6 +2,13 @@
 
 Minecraft 26.3, Fabric Loader 0.19.5. Pack-Quelle: `pack/` (packwiz). Erzeugt aus den `.pw.toml`-Dateien.
 Daneben das leichte Pack für schwache Rechner: [OpenCraft Lite](#opencraft-lite) (`pack-lite/`, aus `pack/` erzeugt).
+Spieler starten über die Prism-Starter-ZIP `OpenCraft.zip` (holt `…/main/pack/pack.toml` bei jedem Start).
+
+**Arbeitsspeicher** (Starter-ZIPs vom 2026-12-17): Hauptpack 2048 bis 8192 MB, Lite 1024 bis 4096 MB (vorher 512 bis 4096 und
+1024 bis 3072). Der Wert steht in der `instance.cfg` der Starter-ZIP und gilt nur beim Import; das Pack selbst kann ihn nicht
+ändern. Wer schon spielt, stellt ihn in Prism selbst um: Instanz bearbeiten → Einstellungen → Java → Haken bei „Speicher“,
+„Maximale Speicherzuweisung“ 8192 MiB (Lite 4096 MiB). Faustregel: höchstens die Hälfte des Arbeitsspeichers im PC; mit 8 GB
+im PC lieber Lite.
 
 ## Mods im Pack (162)
 
@@ -419,7 +426,8 @@ Server ändert sich nichts. `pack-lite/` wird aus `pack/` erzeugt und nie von Ha
 Braucht `jq` und packwiz (`$PACKWIZ`, sonst aus dem PATH). **Nach jeder Änderung an `pack/` laufen lassen und `pack-lite/`
 mit committen**, sonst bleibt Lite auf dem alten Stand. Die Version kommt aus `pack/pack.toml`.
 
-- **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 3072 MB.
+- **Verteilung:** eigene Prism-Starter-ZIP `OpenCraft Lite.zip` mit `…/main/pack-lite/pack.toml`, Speicher 1024 bis 4096 MB
+  (ZIP vom 2026-12-17, vorher 3072).
   Sie aktualisiert sich wie das Hauptpack bei jedem Start.
 - **Raus:** [`lite-ohne.txt`](lite-ohne.txt), mit Grund je Zeile: 36 Mods, 12 Resourcepacks (mit dem eigenen Ordner
   `ji-afk-cinematic-local`), beide Shaderpacks und die Configs dazu. Mit der Zugabe MoreCulling 127 statt 162 Mods.
